@@ -400,7 +400,7 @@
   "date_added": "2022-09-30 07:56:39.348142",
   "quality_rating": 4.0,
   "rating_label": "優秀普及作品",
-  "key_review": "日本暢銷 300 天",
+  "key_review": "日本暢銷 300 天，商業書大賞第三名，普及化阿德勒心理學經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/51.jpg"
@@ -666,7 +666,7 @@
   "date_added": "2023-03-22 13:36:06.417212",
   "quality_rating": 3.0,
   "rating_label": "流行暢銷",
-  "key_review": "企業教練 Dan Sullivan 核心理念",
+  "key_review": "企業教練 Dan Sullivan 核心理念，科技創業圈流行，無重大獎項",
   "confidence": "推測",
   "reading_status": "read",
   "cover": "covers/83.jpg"
@@ -694,7 +694,7 @@
   "date_added": "2023-03-30 13:07:08.503332",
   "quality_rating": 3.0,
   "rating_label": "優秀普及作品",
-  "key_review": "Tim Ferriss 高度推薦",
+  "key_review": "Tim Ferriss 高度推薦，部落格文章集，簡潔哲學散文",
   "confidence": "推測",
   "reading_status": "skim",
   "cover": "covers/86.jpg"
@@ -876,7 +876,7 @@
   "date_added": "2023-04-10 11:48:09.735893",
   "quality_rating": 5.0,
   "rating_label": "普立茲獎",
-  "key_review": "原名 Guns",
+  "key_review": "原名 Guns，Germs，and Steel，人類文明發展經典，普立茲獎得獎",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/115.jpg"
@@ -1044,7 +1044,7 @@
   "date_added": "2023-04-30 13:00:19.738234",
   "quality_rating": 2.0,
   "rating_label": "流行暢銷",
-  "key_review": "WSJ 暢銷榜第一",
+  "key_review": "WSJ 暢銷榜第一，Mindvalley 創辦人作品，商業自助",
   "confidence": "推測",
   "reading_status": "read",
   "cover": "covers/132.jpg"
@@ -1058,7 +1058,7 @@
   "date_added": "2023-04-30 13:00:20.763393",
   "quality_rating": 2.0,
   "rating_label": "流行暢銷",
-  "key_review": "NYT 暢銷榜第十",
+  "key_review": "NYT 暢銷榜第十，Mindvalley 創辦人，個人成長平台推廣",
   "confidence": "推測",
   "reading_status": "read",
   "cover": "covers/133.jpg"
@@ -1282,7 +1282,7 @@
   "date_added": "2023-07-16 13:11:27.341953",
   "quality_rating": 4.0,
   "rating_label": "靈性經典",
-  "key_review": "暢銷千萬冊",
+  "key_review": "暢銷千萬冊，當代靈性導師代表作，翻譯 33 種語言",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/161.jpg"
@@ -2346,7 +2346,7 @@
   "date_added": "2024-05-24 13:18:28.558923",
   "quality_rating": 4.0,
   "rating_label": "領導學佳作",
-  "key_review": "TED 演講千萬觀看",
+  "key_review": "TED 演講千萬觀看，商業領導暢銷書，組織文化經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/264.jpg"
@@ -3410,7 +3410,7 @@
   "date_added": "2024-05-30 08:34:33.786843",
   "quality_rating": 5.0,
   "rating_label": "科普經典",
-  "key_review": "原名 Surely You're Joking",
+  "key_review": "原名 Surely You're Joking，Mr. Feynman!，最受歡迎的科學家回憶錄之一",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/365.jpg"
@@ -4558,7 +4558,7 @@
   "date_added": "2023-07-06 06:16:20",
   "quality_rating": 3.0,
   "rating_label": "流行暢銷",
-  "key_review": "Tim Ferriss 首部訪談集",
+  "key_review": "Tim Ferriss 首部訪談集，創業生產力經典，矽谷名人",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/469.jpg"
@@ -4796,7 +4796,7 @@
   "date_added": "2024-07-06 06:16:21.968381",
   "quality_rating": 3.0,
   "rating_label": "優秀普及作品",
-  "key_review": "瑞典精神科醫師科普作品",
+  "key_review": "瑞典精神科醫師科普作品，運動心理學普及，北歐暢銷",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/489.jpg"
@@ -4810,7 +4810,7 @@
   "date_added": "2023-07-06 06:16:22",
   "quality_rating": 3.0,
   "rating_label": "流行暢銷",
-  "key_review": "NYT 暢銷書",
+  "key_review": "訪談集結，NYT 暢銷書，podcast 10 億下載，矽谷影響力",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/490.jpg"
@@ -4880,7 +4880,7 @@
   "date_added": "2024-07-06 07:22:52.902551",
   "quality_rating": 5.0,
   "rating_label": "文化經典",
-  "key_review": "121 次退稿後暢銷 500 萬冊",
+  "key_review": "121 次退稿後暢銷 500 萬冊，1974 年文化現象，哲學經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/500.jpg"
@@ -5188,7 +5188,7 @@
   "date_added": "2024-08-12 06:53:40.411423",
   "quality_rating": 4.0,
   "rating_label": "優秀回憶錄",
-  "key_review": "暢銷千萬冊",
+  "key_review": "暢銷千萬冊，生命教育經典，奧普拉推薦",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/586.jpg"
@@ -5482,7 +5482,7 @@
   "date_added": "2024-11-29 07:54:09.589725",
   "quality_rating": 5.0,
   "rating_label": "禪學經典",
-  "key_review": "原名 Zen Mind",
+  "key_review": "原名 Zen Mind，Beginner's Mind，西方禪學入門首選，影響深遠",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/615.jpg"
@@ -5608,7 +5608,7 @@
   "date_added": "2024-12-20 05:44:44.874171",
   "quality_rating": 3.0,
   "rating_label": "優秀普及作品",
-  "key_review": "TED 演講 6000 萬觀看",
+  "key_review": "TED 演講 6000 萬觀看，創意生活指南，暢銷作家",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/632.jpg"
@@ -6014,7 +6014,7 @@
   "date_added": "2025-01-13 06:25:57.230037",
   "quality_rating": 5.0,
   "rating_label": "心理學經典",
-  "key_review": "美國十大影響力書籍",
+  "key_review": "美國十大影響力書籍，存在主義治療奠基，翻譯 52 語言",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/670.jpg"
@@ -6826,7 +6826,7 @@
   "date_added": "2025-03-03 11:20:37.914419",
   "quality_rating": 4.0,
   "rating_label": "學術佳作",
-  "key_review": "哲學家 John Searle 心靈哲學入門",
+  "key_review": "哲學家 John Searle 心靈哲學入門，牛津大學出版",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/785.jpg"
@@ -8422,7 +8422,7 @@
   "date_added": "0101-01-01 00:00:00",
   "quality_rating": 3.0,
   "rating_label": "流行測評",
-  "key_review": "原名 Now",
+  "key_review": "原名 Now，Discover Your Strengths，蓋洛普優勢理論",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1023.jpg"
@@ -8744,7 +8744,7 @@
   "date_added": "0101-01-01 00:00:00",
   "quality_rating": 3.0,
   "rating_label": "流行暢銷",
-  "key_review": "1910 年新思想運動經典",
+  "key_review": "1910 年新思想運動經典，吸引力法則源頭，復刻暢銷",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1046.jpg"
@@ -8758,7 +8758,7 @@
   "date_added": "0101-01-01 00:00:00",
   "quality_rating": 2.0,
   "rating_label": "流行暢銷",
-  "key_review": "吸引力法則代表作",
+  "key_review": "吸引力法則代表作，新時代運動，缺乏學術認可",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1047.jpg"
@@ -8772,7 +8772,7 @@
   "date_added": "0101-01-01 00:00:00",
   "quality_rating": 3.0,
   "rating_label": "靈性暢銷",
-  "key_review": "NYT 暢銷書",
+  "key_review": "NYT 暢銷書，當代靈性作品，冥想實踐指南",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1048.jpg"
@@ -8786,7 +8786,7 @@
   "date_added": "0101-01-01 00:00:00",
   "quality_rating": 2.0,
   "rating_label": "流行暢銷",
-  "key_review": "吸引力法則續集",
+  "key_review": "吸引力法則續集，NYT 批評偽科學，缺乏學術支持",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1049.jpg"
@@ -11922,7 +11922,7 @@
   "date_added": "2025-07-21 07:57:00.303899",
   "quality_rating": 4.0,
   "rating_label": "靈性經典",
-  "key_review": "克里希那穆提靜心經典",
+  "key_review": "克里希那穆提靜心經典，哲學思想精選，影響深遠",
   "confidence": "推測",
   "reading_status": "skim",
   "cover": "covers/1279.jpg"
@@ -11936,7 +11936,7 @@
   "date_added": "2025-07-21 07:57:00.409776",
   "quality_rating": 4.0,
   "rating_label": "靈性經典",
-  "key_review": "克里希那穆提經典問答",
+  "key_review": "克里希那穆提經典問答，內在轉化探討，思想經典",
   "confidence": "推測",
   "reading_status": "DNF",
   "cover": "covers/1280.jpg"
@@ -11992,7 +11992,7 @@
   "date_added": "2025-07-28 04:01:32.765545",
   "quality_rating": 4.0,
   "rating_label": "優秀回憶錄",
-  "key_review": "存在主義心理治療大師",
+  "key_review": "存在主義心理治療大師，史丹佛榮譽教授，心理治療經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1284.jpg"
@@ -12076,7 +12076,7 @@
   "date_added": "2025-08-07 04:39:25.039000",
   "quality_rating": 5.0,
   "rating_label": "禪學經典",
-  "key_review": "影響深遠",
+  "key_review": "美國禪宗奠基之作，20 世紀百大靈性書籍，影響深遠",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1291.jpg"
@@ -12622,7 +12622,7 @@
   "date_added": "2025-09-16 04:21:41.723568",
   "quality_rating": 5.0,
   "rating_label": "心理學經典",
-  "key_review": "個體心理學創始人",
+  "key_review": "個體心理學創始人，心理學三巨頭之一，學科經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1341.jpg"
@@ -12636,7 +12636,7 @@
   "date_added": "2025-09-16 04:21:41.746239",
   "quality_rating": 5.0,
   "rating_label": "心理學經典",
-  "key_review": "法蘭克福學派代表",
+  "key_review": "法蘭克福學派代表，人本主義心理學經典，學術經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1342.jpg"
@@ -12692,7 +12692,7 @@
   "date_added": "2025-09-29 08:32:03.738438",
   "quality_rating": 4.0,
   "rating_label": "閱讀科學重要作品",
-  "key_review": "原名 Reader",
+  "key_review": "原名 Reader，Come Home，閱讀腦科學權威的數位時代警語",
   "confidence": "推測",
   "reading_status": "read",
   "cover": "covers/1346.jpg"
@@ -12734,7 +12734,7 @@
   "date_added": "2025-09-29 08:32:11.989790",
   "quality_rating": 4.0,
   "rating_label": "優秀對話錄",
-  "key_review": "分子生物學家轉僧侶",
+  "key_review": "分子生物學家轉僧侶，東西方哲學對話，跨文化經典",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1350.jpg"
@@ -14498,7 +14498,7 @@
   "date_added": "2026-01-28 04:08:05.569181",
   "quality_rating": 5.0,
   "rating_label": "學科經典",
-  "key_review": "藝術教育經典。原書 The Elements of Drawing (1857) 影響深遠",
+  "key_review": "藝術教育經典。原書 The Elements of Drawing (1857) 影響深遠，莫內曾言印象派理論九成源於此書。Ruskin 為維多利亞時代最重要藝術評論家。",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1513.jpg"
@@ -15240,7 +15240,7 @@
   "date_added": "2026-04-10 04:07:14.755690",
   "quality_rating": 5.0,
   "rating_label": "文學正典",
-  "key_review": "托爾斯泰晚期傑作",
+  "key_review": "托爾斯泰晚期傑作，公認最偉大中篇小說之一，全球大學文學必讀 (The Death of Ivan Ilyich)",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1581.jpg"
@@ -15492,7 +15492,7 @@
   "date_added": "2026-05-02 07:59:13.161271",
   "quality_rating": 4.0,
   "rating_label": "學術佳作",
-  "key_review": "G.K. Hall 英國文學批評系列",
+  "key_review": "G.K. Hall 英國文學批評系列，狄更斯研究重要學術文獻，英美大學文學課程指定讀物 (Critical Essays on Bleak House)",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1604.jpg"
@@ -16192,7 +16192,7 @@
   "date_added": "2026-06-20 08:20:19.857864",
   "quality_rating": 5.0,
   "rating_label": "心理學經典自傳",
-  "key_review": "榮格晚年自傳，心理學與精神分析領域重要原始文獻 (Memories",
+  "key_review": "榮格晚年自傳，心理學與精神分析領域重要原始文獻 (Memories，Dreams，Reflections)",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1669.jpg"
@@ -16220,7 +16220,7 @@
   "date_added": "2026-06-20 08:20:20.193513",
   "quality_rating": 2.0,
   "rating_label": "暢銷類型小說",
-  "key_review": "#不好看",
+  "key_review": "#不好看，rating下修到兩顆星. 佩納處女作登上紐約時報暢銷榜，屬流行歷史推理小說 (The Lost Apothecary)",
   "confidence": "推測",
   "reading_status": "read",
   "cover": "covers/1671.jpg"
@@ -16542,7 +16542,7 @@
   "date_added": "2026-07-13 05:00:43.924904",
   "quality_rating": 4.0,
   "rating_label": "科學家原典",
-  "key_review": "原名 *Mein Leben",
+  "key_review": "原名 *Mein Leben，meine Weltansicht*，諾貝爾獎得主唯一自述與哲學遺囑，一手文獻",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1711.jpg"
@@ -16598,7 +16598,7 @@
   "date_added": "2026-07-19 06:29:17.325860",
   "quality_rating": 3.0,
   "rating_label": "好評歷史小說",
-  "key_review": "看了快五分之一",
+  "key_review": "原名 *Gutenberg's Apprentice*，古騰堡印刷術題材歷史小說處女作，書評正面但非經典",
   "confidence": "推測",
   "reading_status": "DNF",
   "cover": "covers/1716.jpg"
@@ -16612,7 +16612,7 @@
   "date_added": "2026-07-19 06:29:17.455798",
   "quality_rating": 5.0,
   "rating_label": "20世紀經典",
-  "key_review": "原名 *I",
+  "key_review": "原名 *I，Claudius*，獲 James Tait Black 獎，Modern Library 百大英文小說第14名",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1717.jpg"
@@ -16808,7 +16808,7 @@
   "date_added": "2026-08-08 04:19:53.102433",
   "quality_rating": 5.0,
   "rating_label": "美國文學正典",
-  "key_review": "原名 *Bartleby",
+  "key_review": "原名 *Bartleby，the Scrivener*，「我寧願不」成文學史名句，Library of America 收錄，Deleuze、Agamben、Žižek 均有專論",
   "confidence": "確知",
   "reading_status": "read",
   "cover": "covers/1741.jpg"
@@ -16822,7 +16822,7 @@
   "date_added": "2026-08-08 04:19:53.431519",
   "quality_rating": 4.0,
   "rating_label": "文化理論重要著作",
-  "key_review": "原名 *Culture*（Yale UP",
+  "key_review": "原名 *Culture*（Yale UP，2016），英國馬克思主義理論家梳理兩百年文化概念史，評價良好但非其《文學理論導讀》等級",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1742.jpg"
@@ -17844,7 +17844,7 @@
   "date_added": "2026-10-14 01:29:56.768154",
   "quality_rating": 2.0,
   "rating_label": "衍生作品",
-  "key_review": "原名 *Shakespeare's Sonnets",
+  "key_review": "原名 *Shakespeare's Sonnets，Retold*（2018），James Anthony 把莎士比亞十四行詩改寫成現代英文，附原詩對照、Stephen Fry 作序；原詩為正典，改寫本屬普及讀物",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1822.jpg"
@@ -18208,7 +18208,7 @@
   "date_added": "2026-11-04 02:08:34.789349",
   "quality_rating": 3.0,
   "rating_label": "德語暢銷通識讀物",
-  "key_review": "原名 *Bildung: Alles",
+  "key_review": "原名 *Bildung: Alles，was man wissen muss*（1999），德國英國文學教授撰寫的歐洲文化通識總覽，德國銷量逾百萬冊，但屬普及讀物，觀點偏重歐洲中心、學界評價有限",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1857.jpg"
@@ -18768,7 +18768,7 @@
   "date_added": "2026-12-04 06:12:10.125086",
   "quality_rating": 3.0,
   "rating_label": "名家創作隨筆",
-  "key_review": "龔固爾獎得主談寫作與孤獨的博物館一夜札記（*Le parfum des fleurs la nuit*",
+  "key_review": "龔固爾獎得主談寫作與孤獨的博物館一夜札記（*Le parfum des fleurs la nuit*，2021），法國書評好評、篇幅輕巧",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1899.jpg"
@@ -18782,7 +18782,7 @@
   "date_added": "2026-12-04 06:12:10.917127",
   "quality_rating": 4.0,
   "rating_label": "名家紀實經典",
-  "key_review": "西蒙·波娃記述母親臨終（*Une mort très douce*",
+  "key_review": "西蒙·波娃記述母親臨終（*Une mort très douce*，1964），沙特譽為她最好的作品，死亡書寫經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1900.jpg"
@@ -18796,7 +18796,7 @@
   "date_added": "2026-12-04 06:12:11.698162",
   "quality_rating": 4.0,
   "rating_label": "大屠殺見證文學",
-  "key_review": "奧許維茲倖存者寫給未歸父親的信（*Et tu n'es pas revenu*",
+  "key_review": "奧許維茲倖存者寫給未歸父親的信（*Et tu n'es pas revenu*，2015），法國暢銷、多國翻譯，見證文學代表作",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1901.jpg"
@@ -18810,7 +18810,7 @@
   "date_added": "2026-12-04 06:12:12.490911",
   "quality_rating": 4.0,
   "rating_label": "諾貝爾得主作品",
-  "key_review": "2022 諾貝爾文學獎得主記錄母親失智晚年的日記（*Je ne suis pas sortie de ma nuit*",
+  "key_review": "2022 諾貝爾文學獎得主記錄母親失智晚年的日記（*Je ne suis pas sortie de ma nuit*，1997），與《一個女人的故事》互為對照",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1902.jpg"
@@ -18824,7 +18824,7 @@
   "date_added": "2026-12-04 06:12:13.280355",
   "quality_rating": 5.0,
   "rating_label": "哲學文學正典",
-  "key_review": "沙特存在主義小說代表作（*La Nausée*",
+  "key_review": "沙特存在主義小說代表作（*La Nausée*，1938），二十世紀法國文學與哲學正典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1903.jpg"
@@ -18852,7 +18852,7 @@
   "date_added": "2026-12-04 06:12:14.856844",
   "quality_rating": 4.0,
   "rating_label": "現代經典小說",
-  "key_review": "莎岡十八歲成名作（*Bonjour tristesse*",
+  "key_review": "莎岡十八歲成名作（*Bonjour tristesse*，1954），獲法國評論家獎，戰後法國文學現象級經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1905.jpg"
@@ -18880,7 +18880,7 @@
   "date_added": "2026-12-04 06:12:15.890062",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "普魯斯特《追憶》第一卷（*Du côté de chez Swann*",
+  "key_review": "普魯斯特《追憶》第一卷（*Du côté de chez Swann*，1913），二十世紀小說正典；陳太乙譯本為繁中直譯新版",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1907.jpg"
@@ -18894,7 +18894,7 @@
   "date_added": "2026-12-04 06:12:16.405628",
   "quality_rating": 3.0,
   "rating_label": "名家紀實",
-  "key_review": "法國小說家記錄陪父親走向安樂死（*Tout s'est bien passé*",
+  "key_review": "法國小說家記錄陪父親走向安樂死（*Tout s'est bien passé*，2013），獲 Prix Jean Freustié，2021 年由歐容改編電影",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1908.jpg"
@@ -18908,7 +18908,7 @@
   "date_added": "2026-12-04 06:12:17.186031",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "卡繆《異鄉人》英譯（*L'Étranger*",
+  "key_review": "卡繆《異鄉人》英譯（*L'Étranger*，1942），諾貝爾得主代表作、存在主義小說正典；Everyman's Library 精裝版",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1909.jpg"
@@ -18936,7 +18936,7 @@
   "date_added": "2026-12-04 06:12:18.222281",
   "quality_rating": 4.0,
   "rating_label": "權威傳記",
-  "key_review": "艾薩克森以達文西七千頁筆記寫成的傳記（*Leonardo da Vinci*",
+  "key_review": "艾薩克森以達文西七千頁筆記寫成的傳記（*Leonardo da Vinci*，2017），紐約時報暢銷、書評普遍推崇",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1911.jpg"
@@ -18950,7 +18950,7 @@
   "date_added": "2026-12-04 06:12:19.008475",
   "quality_rating": 4.0,
   "rating_label": "學術普及重要企劃",
-  "key_review": "阿拉伯世界通史（*Arabs: A 3",
+  "key_review": "阿拉伯世界通史（*Arabs: A 3，000-Year History*，2019），Sunday Times 與 TLS 年度選書",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1912.jpg"
@@ -18964,7 +18964,7 @@
   "date_added": "2026-12-04 06:12:19.794691",
   "quality_rating": 4.0,
   "rating_label": "自然書寫經典",
-  "key_review": "麥克法倫成名作（*Mountains of the Mind*",
+  "key_review": "麥克法倫成名作（*Mountains of the Mind*，2003），獲 Guardian First Book Award，當代英國自然書寫代表",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1913.jpg"
@@ -18992,7 +18992,7 @@
   "date_added": "2026-12-04 06:15:53.303576",
   "quality_rating": 4.0,
   "rating_label": "名家傳記小說",
-  "key_review": "以蕭士塔高維契為主角的傳記小說（*The Noise of Time*",
+  "key_review": "以蕭士塔高維契為主角的傳記小說（*The Noise of Time*，2016），書評推崇其寫藝術與極權的張力",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1915.jpg"
@@ -19006,7 +19006,7 @@
   "date_added": "2026-12-04 06:15:54.074113",
   "quality_rating": 4.0,
   "rating_label": "現代暢銷經典",
-  "key_review": "《哈利波特》第六集（*Half-Blood Prince*",
+  "key_review": "《哈利波特》第六集（*Half-Blood Prince*，2005），全球現象級奇幻系列",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1916.jpg"
@@ -19020,7 +19020,7 @@
   "date_added": "2026-12-04 06:15:54.601031",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "托瑪斯·曼代表作（*Der Zauberberg*",
+  "key_review": "托瑪斯·曼代表作（*Der Zauberberg*，1924），二十世紀德語小說正典、諾貝爾得主核心作品",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1917.jpg"
@@ -19034,7 +19034,7 @@
   "date_added": "2026-12-04 06:15:55.117254",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "托瑪斯·曼晚年巨著（*Doktor Faustus*",
+  "key_review": "托瑪斯·曼晚年巨著（*Doktor Faustus*，1947），以作曲家寓言德國命運；彭淮棟譯本備受推崇",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1918.jpg"
@@ -19048,7 +19048,7 @@
   "date_added": "2026-12-04 06:15:55.631402",
   "quality_rating": 4.0,
   "rating_label": "經典改寫",
-  "key_review": "蘭姆姊弟將莎劇改寫為散文故事（*Tales from Shakespeare*",
+  "key_review": "蘭姆姊弟將莎劇改寫為散文故事（*Tales from Shakespeare*，1807），兩百年來的莎士比亞入門經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1919.jpg"
@@ -19062,7 +19062,7 @@
   "date_added": "2026-12-04 06:15:56.147662",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "奧斯汀代表作（*Pride and Prejudice*",
+  "key_review": "奧斯汀代表作（*Pride and Prejudice*，1813），英國小說正典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1920.jpg"
@@ -19076,7 +19076,7 @@
   "date_added": "2026-12-04 06:15:56.663014",
   "quality_rating": 4.0,
   "rating_label": "現代經典小說",
-  "key_review": "伊薛伍德代表作（*A Single Man*",
+  "key_review": "伊薛伍德代表作（*A Single Man*，1964），同志文學經典，湯姆·福特改編電影",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1921.jpg"
@@ -19090,7 +19090,7 @@
   "date_added": "2026-12-04 06:15:57.178832",
   "quality_rating": 4.0,
   "rating_label": "名家代表作",
-  "key_review": "梅鐸獲 James Tait Black 獎之作（*The Black Prince*",
+  "key_review": "梅鐸獲 James Tait Black 獎之作（*The Black Prince*，1973），二十世紀英國小說名作",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1922.jpg"
@@ -19104,7 +19104,7 @@
   "date_added": "2026-12-04 06:15:57.697746",
   "quality_rating": 3.0,
   "rating_label": "學者小說",
-  "key_review": "伊格頓唯一長篇小說（*Saints and Scholars*",
+  "key_review": "伊格頓唯一長篇小說（*Saints and Scholars*，1987），虛構維根斯坦與愛爾蘭革命者相遇，名氣遠不如其理論著作",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1923.jpg"
@@ -19118,7 +19118,7 @@
   "date_added": "2026-12-04 06:15:58.483099",
   "quality_rating": 4.0,
   "rating_label": "維多利亞經典",
-  "key_review": "卡萊爾諷刺哲學名著（*Sartor Resartus*",
+  "key_review": "卡萊爾諷刺哲學名著（*Sartor Resartus*，1836），影響愛默生等人的維多利亞時代經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1924.jpg"
@@ -19132,7 +19132,7 @@
   "date_added": "2026-12-04 06:15:59.280579",
   "quality_rating": 3.0,
   "rating_label": "當代哲學普及",
-  "key_review": "美學哲學家談作品與創作者道德（*Drawing the Line*",
+  "key_review": "美學哲學家談作品與創作者道德（*Drawing the Line*，2022），議題切身、學界評價良好",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1925.jpg"
@@ -19160,7 +19160,7 @@
   "date_added": "2026-12-04 06:16:00.584523",
   "quality_rating": 3.0,
   "rating_label": "心理普及",
-  "key_review": "法國精神科醫師談自尊（*L'estime de soi*",
+  "key_review": "法國精神科醫師談自尊（*L'estime de soi*，1999），法國長銷心理普及書",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1927.jpg"
@@ -19174,7 +19174,7 @@
   "date_added": "2026-12-04 06:16:01.099723",
   "quality_rating": 4.0,
   "rating_label": "名校公開課",
-  "key_review": "耶魯公開課改編（*Death*",
+  "key_review": "耶魯公開課改編（*Death*，2012），死亡哲學入門代表作",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1928.jpg"
@@ -19188,7 +19188,7 @@
   "date_added": "2026-12-04 06:16:01.612997",
   "quality_rating": 5.0,
   "rating_label": "美國文學正典",
-  "key_review": "梭羅《湖濱散記》（*Walden*",
+  "key_review": "梭羅《湖濱散記》（*Walden*，1854），美國自然書寫與散文正典；林麗雪譯",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1929.jpg"
@@ -19202,7 +19202,7 @@
   "date_added": "2026-12-04 06:16:02.133845",
   "quality_rating": 5.0,
   "rating_label": "美國文學正典",
-  "key_review": "梭羅《湖濱散記》（*Walden*",
+  "key_review": "梭羅《湖濱散記》（*Walden*，1854），美國自然書寫與散文正典；王家新、李昕譯",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1930.jpg"
@@ -19216,7 +19216,7 @@
   "date_added": "2026-12-04 06:16:02.919217",
   "quality_rating": 5.0,
   "rating_label": "哲學正典",
-  "key_review": "羅素經典哲學入門（*The Problems of Philosophy*",
+  "key_review": "羅素經典哲學入門（*The Problems of Philosophy*，1912），百年來最常用的哲學導論",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1931.jpg"
@@ -19230,7 +19230,7 @@
   "date_added": "2026-12-04 06:16:03.433935",
   "quality_rating": 4.0,
   "rating_label": "名家經典",
-  "key_review": "佛洛姆遺作（*The Art of Being*",
+  "key_review": "佛洛姆遺作（*The Art of Being*，1989），《擁有還是存在》的實踐篇",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1932.jpg"
@@ -19244,7 +19244,7 @@
   "date_added": "2026-12-04 06:20:24.283347",
   "quality_rating": 4.0,
   "rating_label": "名家閱讀經典",
-  "key_review": "吳爾芙兩卷《普通讀者》選譯（*The Common Reader*",
+  "key_review": "吳爾芙兩卷《普通讀者》選譯（*The Common Reader*，1925/1932），二十世紀最著名的讀書隨筆",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1933.jpg"
@@ -19258,7 +19258,7 @@
   "date_added": "2026-12-04 06:20:25.110243",
   "quality_rating": 5.0,
   "rating_label": "女性主義正典",
-  "key_review": "吳爾芙談女性與寫作的經典講稿（*A Room of One's Own*",
+  "key_review": "吳爾芙談女性與寫作的經典講稿（*A Room of One's Own*，1929），女性主義文學批評奠基之作",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1934.jpg"
@@ -19272,7 +19272,7 @@
   "date_added": "2026-12-04 06:20:25.641779",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "吳爾芙意識流代表作（*To the Lighthouse*",
+  "key_review": "吳爾芙意識流代表作（*To the Lighthouse*，1927），現代主義小說正典；志文新潮文庫孔繁雲譯本",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1935.jpg"
@@ -19300,10 +19300,10 @@
   "date_added": "2026-12-04 06:20:26.705147",
   "quality_rating": 4.0,
   "rating_label": "哲學經典",
-  "key_review": "休謨論說文選（*Essays",
+  "key_review": "休謨論說文選（*Essays，Moral，Political，and Literary*），蘇格蘭啟蒙代表文本；志文新潮文庫版",
   "confidence": "確知",
   "reading_status": "",
-  "cover": null
+  "cover": "covers/1937.jpg"
  },
  {
   "id": 1938,
@@ -19314,7 +19314,7 @@
   "date_added": "2026-12-04 06:20:27.529322",
   "quality_rating": 5.0,
   "rating_label": "哲學正典",
-  "key_review": "休謨知識論代表作（*An Enquiry Concerning Human Understanding*",
+  "key_review": "休謨知識論代表作（*An Enquiry Concerning Human Understanding*，1748），經驗論哲學正典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1938.jpg"
@@ -19328,7 +19328,7 @@
   "date_added": "2026-12-04 06:20:28.330744",
   "quality_rating": 4.0,
   "rating_label": "哲學名家普及",
-  "key_review": "叔本華《附錄與補遺》中的人生格言（*Aphorismen zur Lebensweisheit*",
+  "key_review": "叔本華《附錄與補遺》中的人生格言（*Aphorismen zur Lebensweisheit*，1851），流傳最廣的叔本華作品",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1939.jpg"
@@ -19370,7 +19370,7 @@
   "date_added": "2026-12-04 06:20:29.955621",
   "quality_rating": 5.0,
   "rating_label": "科幻正典",
-  "key_review": "布萊伯利反烏托邦經典（*Fahrenheit 451*",
+  "key_review": "布萊伯利反烏托邦經典（*Fahrenheit 451*，1953），與《一九八四》並列焚書寓言",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1942.jpg"
@@ -19398,7 +19398,7 @@
   "date_added": "2026-12-04 06:20:31.305238",
   "quality_rating": 4.0,
   "rating_label": "名家處女作",
-  "key_review": "石黑一雄首部長篇（*A Pale View of Hills*",
+  "key_review": "石黑一雄首部長篇（*A Pale View of Hills*，1982），獲 Winifred Holtby 獎，2025 年改編電影",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1944.jpg"
@@ -19440,7 +19440,7 @@
   "date_added": "2026-12-04 06:20:33.228371",
   "quality_rating": 5.0,
   "rating_label": "普立茲經典",
-  "key_review": "懷爾德代表作（*The Bridge of San Luis Rey*",
+  "key_review": "懷爾德代表作（*The Bridge of San Luis Rey*，1927），普立茲小說獎，現代文庫百大小說",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1947.jpg"
@@ -19454,7 +19454,7 @@
   "date_added": "2026-12-04 06:20:33.770209",
   "quality_rating": 3.0,
   "rating_label": "名家早期作品",
-  "key_review": "《史托納》作者的處女作（*Nothing But the Night*",
+  "key_review": "《史托納》作者的處女作（*Nothing But the Night*，1948），作者本人後來不甚滿意，價值在於作家研究",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1948.jpg"
@@ -19482,7 +19482,7 @@
   "date_added": "2026-12-04 06:20:34.890181",
   "quality_rating": 5.0,
   "rating_label": "美國文學正典",
-  "key_review": "沙林傑代表作（*The Catcher in the Rye*",
+  "key_review": "沙林傑代表作（*The Catcher in the Rye*，1951），二十世紀美國成長小說正典；作者百歲紀念版",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1950.jpg"
@@ -19496,7 +19496,7 @@
   "date_added": "2026-12-04 06:20:35.435389",
   "quality_rating": 5.0,
   "rating_label": "西方正典",
-  "key_review": "梅爾維爾巨著（*Moby-Dick*",
+  "key_review": "梅爾維爾巨著（*Moby-Dick*，1851），美國文學正典；陳榮彬全譯本",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1951.jpg"
@@ -19510,7 +19510,7 @@
   "date_added": "2026-12-04 06:20:35.985696",
   "quality_rating": 5.0,
   "rating_label": "諾貝爾得主代表作",
-  "key_review": "海明威普立茲獎作品（*The Old Man and the Sea*",
+  "key_review": "海明威普立茲獎作品（*The Old Man and the Sea*，1952），促成其獲諾貝爾獎；楊照譯",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1952.jpg"
@@ -19538,7 +19538,7 @@
   "date_added": "2026-12-04 06:22:47.028222",
   "quality_rating": 4.0,
   "rating_label": "名家回憶錄",
-  "key_review": "佩蒂·史密斯回憶錄新作（*Bread of Angels*",
+  "key_review": "佩蒂·史密斯回憶錄新作（*Bread of Angels*，2025），延續《只是孩子》的自傳書寫",
   "confidence": "推測",
   "reading_status": "",
   "cover": "covers/1954.jpg"
@@ -19552,7 +19552,7 @@
   "date_added": "2026-12-04 06:22:47.577749",
   "quality_rating": 4.0,
   "rating_label": "當代文學佳作",
-  "key_review": "越裔美國詩人首部小說（*On Earth We're Briefly Gorgeous*",
+  "key_review": "越裔美國詩人首部小說（*On Earth We're Briefly Gorgeous*，2019），紐約時報暢銷、多項大獎入圍",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1955.jpg"
@@ -19566,7 +19566,7 @@
   "date_added": "2026-12-04 06:22:48.363280",
   "quality_rating": 4.0,
   "rating_label": "現代經典小說",
-  "key_review": "塔特成名作（*The Secret History*",
+  "key_review": "塔特成名作（*The Secret History*，1992），校園黑暗學院派小說始祖，長銷經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1956.jpg"
@@ -19580,7 +19580,7 @@
   "date_added": "2026-12-04 06:22:48.883033",
   "quality_rating": 5.0,
   "rating_label": "科幻正典",
-  "key_review": "姜峯楠第一本小說集（*Stories of Your Life and Others*",
+  "key_review": "姜峯楠第一本小說集（*Stories of Your Life and Others*，2002），篇篇獲雨果／星雲獎，同名篇改編電影《異星入境》",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1957.jpg"
@@ -19594,7 +19594,7 @@
   "date_added": "2026-12-04 06:22:49.401831",
   "quality_rating": 3.0,
   "rating_label": "暢銷驚悚",
-  "key_review": "《朝聖者》作者睽違十年續作（*The Year of the Locust*",
+  "key_review": "《朝聖者》作者睽違十年續作（*The Year of the Locust*，2023），類型小說暢銷作",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1958.jpg"
@@ -19608,7 +19608,7 @@
   "date_added": "2026-12-04 06:22:50.202008",
   "quality_rating": 5.0,
   "rating_label": "諾貝爾得主代表作",
-  "key_review": "薩拉馬戈代表作之一（*O Ano da Morte de Ricardo Reis*",
+  "key_review": "薩拉馬戈代表作之一（*O Ano da Morte de Ricardo Reis*，1984），向佩索亞致敬的後設小說",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1959.jpg"
@@ -19622,10 +19622,10 @@
   "date_added": "2026-12-04 06:22:50.991932",
   "quality_rating": 4.0,
   "rating_label": "兒童文學經典",
-  "key_review": "義大利兒童文學經典（*Cuore*",
+  "key_review": "義大利兒童文學經典（*Cuore*，1886），百年來華文世界最普及的翻譯讀物之一",
   "confidence": "確知",
   "reading_status": "",
-  "cover": null
+  "cover": "covers/1960.jpg"
  },
  {
   "id": 1961,
@@ -19664,7 +19664,7 @@
   "date_added": "2026-12-04 06:22:52.812752",
   "quality_rating": 3.0,
   "rating_label": "書店隨筆",
-  "key_review": "倫敦古書店 Henry Sotheran 店員回憶（*Once Upon a Tome*",
+  "key_review": "倫敦古書店 Henry Sotheran 店員回憶（*Once Upon a Tome*，2022），英國書評好評的幽默書業隨筆",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1963.jpg"
@@ -19678,7 +19678,7 @@
   "date_added": "2026-12-04 06:22:53.329580",
   "quality_rating": 3.0,
   "rating_label": "書店隨筆",
-  "key_review": "坎特伯里水石書店店長的書業文化史（*The Bookseller's Tale*",
+  "key_review": "坎特伯里水石書店店長的書業文化史（*The Bookseller's Tale*，2020），英國書評推薦",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1964.jpg"
@@ -19692,7 +19692,7 @@
   "date_added": "2026-12-04 06:22:53.846937",
   "quality_rating": 4.0,
   "rating_label": "紀實佳作",
-  "key_review": "以洛杉磯中央圖書館大火為軸的圖書館史（*The Library Book*",
+  "key_review": "以洛杉磯中央圖書館大火為軸的圖書館史（*The Library Book*，2018），紐約時報暢銷、年度好書",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1965.jpg"
@@ -19723,7 +19723,7 @@
   "key_review": "漱石成名作（1905），日本近代文學正典",
   "confidence": "確知",
   "reading_status": "",
-  "cover": null
+  "cover": "covers/1967.jpg"
  },
  {
   "id": 1968,
@@ -19748,7 +19748,7 @@
   "date_added": "2026-12-04 06:22:56.452002",
   "quality_rating": 4.0,
   "rating_label": "設計經典",
-  "key_review": "*Wabi-Sabi for Artists",
+  "key_review": "*Wabi-Sabi for Artists，Designers，Poets & Philosophers*（1994），英語世界介紹侘寂美學的經典小書",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1969.jpg"
@@ -19762,7 +19762,7 @@
   "date_added": "2026-12-04 06:22:56.968039",
   "quality_rating": 4.0,
   "rating_label": "德語經典",
-  "key_review": "霍爾瓦特反法西斯小說（*Jugend ohne Gott*",
+  "key_review": "霍爾瓦特反法西斯小說（*Jugend ohne Gott*，1937），德語區中學必讀經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1970.jpg"
@@ -19776,7 +19776,7 @@
   "date_added": "2026-12-04 06:22:57.484355",
   "quality_rating": 5.0,
   "rating_label": "中歐文學正典",
-  "key_review": "赫拉巴爾自認代表作（*Příliš hlučná samota*",
+  "key_review": "赫拉巴爾自認代表作（*Příliš hlučná samota*，1976），愛書人必讀的捷克文學經典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1971.jpg"
@@ -19790,7 +19790,7 @@
   "date_added": "2026-12-04 06:22:58.270493",
   "quality_rating": 5.0,
   "rating_label": "後設小說正典",
-  "key_review": "卡爾維諾代表作（*Se una notte d'inverno un viaggiatore*",
+  "key_review": "卡爾維諾代表作（*Se una notte d'inverno un viaggiatore*，1979），二十世紀後設小說正典",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1972.jpg"
@@ -19902,7 +19902,7 @@
   "date_added": "2026-12-04 07:01:05.705168",
   "quality_rating": 4.0,
   "rating_label": "閱讀理論名作",
-  "key_review": "法國文學教授的反諷閱讀論（*Comment parler des livres que l'on n'a pas lus?*",
+  "key_review": "法國文學教授的反諷閱讀論（*Comment parler des livres que l'on n'a pas lus?*，2007），國際暢銷、引發廣泛討論",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1980.jpg"
@@ -19916,10 +19916,10 @@
   "date_added": "2026-12-04 07:01:06.364531",
   "quality_rating": 5.0,
   "rating_label": "名家文學評論",
-  "key_review": "卡爾維諾經典評論集（*Perché leggere i classici*",
+  "key_review": "卡爾維諾經典評論集（*Perché leggere i classici*，1991），〈經典的十四個定義〉廣被引用",
   "confidence": "確知",
   "reading_status": "",
-  "cover": null
+  "cover": "covers/1981.jpg"
  },
  {
   "id": 1982,
@@ -19930,7 +19930,7 @@
   "date_added": "2026-12-04 07:01:06.965700",
   "quality_rating": 4.0,
   "rating_label": "名家文學閱讀課",
-  "key_review": "布克獎得主的短篇精讀課（*A Swim in a Pond in the Rain*",
+  "key_review": "布克獎得主的短篇精讀課（*A Swim in a Pond in the Rain*，2021），紐約時報暢銷、寫作者必讀",
   "confidence": "確知",
   "reading_status": "",
   "cover": "covers/1982.jpg"
