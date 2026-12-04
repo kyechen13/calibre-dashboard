@@ -140,7 +140,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "skim",
   "cover": "covers/16.jpg"
  },
  {
@@ -9596,7 +9596,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1021.jpg"
  },
  {
@@ -9676,7 +9676,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1026.jpg"
  },
  {
@@ -9692,7 +9692,7 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1027.jpg"
  },
  {
@@ -10012,7 +10012,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1047.jpg"
  },
  {
@@ -10044,7 +10044,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1049.jpg"
  },
  {
@@ -10060,7 +10060,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1050.jpg"
  },
  {
@@ -10076,7 +10076,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1051.jpg"
  },
  {
@@ -10092,7 +10092,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1052.jpg"
  },
  {
@@ -11756,7 +11756,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1157.jpg"
  },
  {
@@ -15694,22 +15694,6 @@
   "role": "調劑",
   "reading_status": "",
   "cover": "covers/1451.jpg"
- },
- {
-  "id": 1452,
-  "title": "道林·格雷的畫像",
-  "authors": "Oscar Wilde",
-  "tags": "#中譯、1. classic、📚fundamental reading list",
-  "pubdate": "2016-12-31",
-  "date_added": "2025-11-10 08:05:16.567127",
-  "quality_rating": 5.0,
-  "rating_label": "學科經典",
-  "key_review": "唯美主義文學經典，Wilde唯一長篇（另一版本）。原書名：The Picture of Dorian Gray",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "reading_status": "",
-  "cover": "covers/1452.jpg"
  },
  {
   "id": 1453,
@@ -20428,7 +20412,7 @@
   "confidence": "確知",
   "weight": "重",
   "role": "主線",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1828.jpg"
  },
  {
@@ -21772,7 +21756,7 @@
   "confidence": "確知",
   "weight": "中",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1920.jpg"
  },
  {
@@ -22102,10 +22086,10 @@
   "tags": "紙本書、1. classic",
   "pubdate": "0101-01-01",
   "date_added": "0101-01-01 00:00:00",
-  "quality_rating": null,
-  "rating_label": "",
-  "key_review": "",
-  "confidence": "",
+  "quality_rating": 5.0,
+  "rating_label": "學科經典",
+  "key_review": "唯美主義文學經典，Wilde唯一長篇。原書名：The Picture of Dorian Gray",
+  "confidence": "推測",
   "weight": "中",
   "role": "調劑",
   "reading_status": "",
@@ -22428,7 +22412,7 @@
   "confidence": "確知",
   "weight": "輕",
   "role": "調劑",
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1961.jpg"
  },
  {

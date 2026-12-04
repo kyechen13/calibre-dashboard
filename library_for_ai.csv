@@ -7,7 +7,7 @@ Rework 重來,David Heinemeier Hansson,#中譯、4. self-dev,4.0,創業圈經典
 午夜圖書館,Matt Haig,#台版、1. fiction,3.0,暢銷好評,全球暢銷，Goodreads Choice Award，但非文學經典。原書名：The Midnight Library,推測,輕,調劑,read,2022-08-21 10:18:51.673028
 原子習慣：細微改變帶來巨大成就的實證法則,James Clear,#台版、4. self-dev,4.0,現象級暢銷,全球銷量逾 1500 萬冊，習慣養成領域最具影響力的當代作品,推測,輕,調劑,,2022-08-21 10:19:12.301305
 Moonwalking with Einstein,Joshua Foer,#台版、2. methodology,3.0,暢銷佳作,紐約時報暢銷書，記憶術普及讀物，參與式新聞寫作但非學術經典,推測,重,調劑,,2022-08-21 10:19:45.731623
-少，但是更好,Greg McKeown,#台版、紙本書、4. self-dev,4.0,生產力佳作,原名 Essentialism，NYT 暢銷，專注力/減法思維代表作,推測,輕,調劑,,0101-01-01 00:00:00
+少，但是更好,Greg McKeown,#台版、紙本書、4. self-dev,4.0,生產力佳作,原名 Essentialism，NYT 暢銷，專注力/減法思維代表作,推測,輕,調劑,skim,0101-01-01 00:00:00
 生時間：高績效時間管理術,Jake Knapp| John Zeratsky,#台版、4. self-dev,3.0,流行暢銷,原名 Make Time，Google Ventures 作者群（Sprint），實用但非經典,推測,輕,調劑,read,2022-08-21 10:23:34.828728
 永遠在上,David Foster Wallace,#中譯、1. fiction,3.0,暢銷好評,DFW次要作品，無法確認具體英文書名。,推測,輕,調劑,,2022-08-21 10:25:19.669906
 貓頭鷹謀殺案,Anthony Horowitz,#中譯、1. fiction,3.0,暢銷好評,暢銷推理，結構巧妙。原書名：Magpie Murders,推測,輕,調劑,read,2022-08-21 10:33:45.962250
@@ -598,13 +598,13 @@ The Adventures of Tom Sawyer,Mark Twain,紙本書,5.0,美國文學正典,原名 
 旅行的藝術,Alain de Botton,紙本書,4.0,旅行文學名作,原名 The Art of Travel，de Botton 最受推崇之作,推測,中,調劑,,0101-01-01 00:00:00
 直到路的盡頭,張子午,紙本書,3.0,台灣紀實,報導者記者早期單車橫貫紀行，真誠之作,推測,中,調劑,,0101-01-01 00:00:00
 死在這裡也不錯,馬家輝,紙本書,3.0,名家專欄,馬家輝旅行專欄集結，港式風流筆記,推測,中,調劑,,0101-01-01 00:00:00
-街角那家唱片行,Rachel Joyce,紙本書,3.0,暢銷小說,原名 The Music Shop，療癒系暢銷小說,推測,輕,調劑,,0101-01-01 00:00:00
+街角那家唱片行,Rachel Joyce,紙本書,3.0,暢銷小說,原名 The Music Shop，療癒系暢銷小說,推測,輕,調劑,read,0101-01-01 00:00:00
 你就是改變的起點,嚴長壽,紙本書,3.0,公共人物論述,嚴長壽台灣建言，影響一時的公共論述,推測,中,調劑,,0101-01-01 00:00:00
 發現我的天才,Marcus Buckingham,紙本書,3.0,流行測評,原名 Now，Discover Your Strengths，蓋洛普優勢理論,推測,輕,調劑,,0101-01-01 00:00:00
 寂寞之井,Radclyffe Hall,紙本書,4.0,同志文學里程碑,原名 The Well of Loneliness，女同志文學開山經典,推測,中,調劑,,0101-01-01 00:00:00
 蒙馬特遺書,邱妙津,紙本書,5.0,台灣同志文學正典,邱妙津代表作，台灣同志文學正典，影響深遠,推測,重,調劑,,0101-01-01 00:00:00
-燕子,朱少麟,紙本書,3.0,台灣暢銷小說,朱少麟第二作，90年代台灣文壇暢銷,推測,輕,調劑,,0101-01-01 00:00:00
-傷心咖啡店之歌,朱少麟,紙本書,4.0,台灣世代經典,朱少麟成名作，90年代台灣都會世代的文化現象,推測,中,調劑,,0101-01-01 00:00:00
+燕子,朱少麟,紙本書,3.0,台灣暢銷小說,朱少麟第二作，90年代台灣文壇暢銷,推測,輕,調劑,read,0101-01-01 00:00:00
+傷心咖啡店之歌,朱少麟,紙本書,4.0,台灣世代經典,朱少麟成名作，90年代台灣都會世代的文化現象,推測,中,調劑,read,0101-01-01 00:00:00
 Word by Word Basic Picture Dictionary,Steven J. Molinsky,紙本書,3.0,語言教材,Molinsky 經典 ESL 圖解字典系列，實用教材,推測,重,查閱,,0101-01-01 00:00:00
 黑天鵝語錄,Nassim Nicholas Taleb,紙本書,3.0,名家語錄,原名 The Bed of Procrustes，Taleb 格言集，輕量,推測,中,調劑,,0101-01-01 00:00:00
 華頓商學院最受歡迎的談判課,Stuart Diamond,紙本書,3.0,談判暢銷,原名 Getting More，華頓談判課暢銷書,推測,輕,調劑,,0101-01-01 00:00:00
@@ -624,12 +624,12 @@ GRDigital 極致的浪漫,阿默,3. aesthetic/design、紙本書,,無法評估,G
 彩繪法語,杉山貴美,紙本書、3. language,,無法評估,法語學習教材，無公開評價可考,,中,查閱,,0101-01-01 00:00:00
 法語動詞——變位及解說,王允道,紙本書、3. language,,無法評估,法語動詞變位參考書，無公開評價可考,,中,查閱,,0101-01-01 00:00:00
 失落的致富經典,Wallace D. Wattles,紙本書、2. mind,3.0,流行暢銷,1910 年新思想運動經典，吸引力法則源頭，復刻暢銷,推測,輕,調劑,,0101-01-01 00:00:00
-財富的吸引力法則,Esther Hicks,紙本書、2. mind,2.0,流行暢銷,吸引力法則代表作，新時代運動，缺乏學術認可,推測,輕,調劑,,0101-01-01 00:00:00
+財富的吸引力法則,Esther Hicks,紙本書、2. mind,2.0,流行暢銷,吸引力法則代表作，新時代運動，缺乏學術認可,推測,輕,調劑,read,0101-01-01 00:00:00
 覺醒的你,Michael A. Singer,紙本書、2. mind,3.0,靈性暢銷,NYT 暢銷書，當代靈性作品，冥想實踐指南,推測,輕,調劑,,0101-01-01 00:00:00
-力量,Rhonda Byrne,紙本書、2. mind,2.0,流行暢銷,吸引力法則續集，NYT 批評偽科學，缺乏學術支持,推測,輕,調劑,,0101-01-01 00:00:00
-簡單生活清單,Dominique Loreau,紙本書、4. self-dev,2.0,小眾作品,法國極簡生活作者，英語世界資料有限,推測,輕,調劑,,0101-01-01 00:00:00
-我決定簡單的生活,佐佐木典士,紙本書、4. self-dev,3.0,極簡暢銷,佐佐木典士極簡主義代表作，日系暢銷,推測,輕,調劑,,0101-01-01 00:00:00
-理想的簡單生活,Dominique Loreau,紙本書、4. self-dev,2.0,小眾作品,原名 L'art de la simplicité，法國作者，英語世界認知度有限,推測,輕,調劑,,0101-01-01 00:00:00
+力量,Rhonda Byrne,紙本書、2. mind,2.0,流行暢銷,吸引力法則續集，NYT 批評偽科學，缺乏學術支持,推測,輕,調劑,read,0101-01-01 00:00:00
+簡單生活清單,Dominique Loreau,紙本書、4. self-dev,2.0,小眾作品,法國極簡生活作者，英語世界資料有限,推測,輕,調劑,read,0101-01-01 00:00:00
+我決定簡單的生活,佐佐木典士,紙本書、4. self-dev,3.0,極簡暢銷,佐佐木典士極簡主義代表作，日系暢銷,推測,輕,調劑,read,0101-01-01 00:00:00
+理想的簡單生活,Dominique Loreau,紙本書、4. self-dev,2.0,小眾作品,原名 L'art de la simplicité，法國作者，英語世界認知度有限,推測,輕,調劑,read,0101-01-01 00:00:00
 網格系統 字體編排原則,Josef Müller-Brockmann,3. aesthetic/design、紙本書,5.0,平面設計正典,原名 Grid Systems，Müller-Brockmann 網格系統聖經,推測,中,調劑,,0101-01-01 00:00:00
 設計幾何學,Kimberly Elam,3. aesthetic/design、紙本書,4.0,設計教育經典,原名 Geometry of Design，比例與構成的標準教材,推測,中,調劑,,0101-01-01 00:00:00
 字體傳奇:影響世界的 Helvetica,Lars Müller,3. aesthetic/design、紙本書,3.0,字體文化誌,Helvetica 五十週年紀念文集，同好向,推測,中,調劑,,0101-01-01 00:00:00
@@ -733,7 +733,7 @@ Kafka on the Shore,村上春樹,紙本書,5.0,村上正典,Kafka on the Shore �
 凝視優雅,Sarah L. Kaufman,紙本書,3.0,文化評論,原名 The Art of Grace，普立茲獎舞評家談優雅,推測,中,調劑,,0101-01-01 00:00:00
 決斷的演算法,Brian Christian,紙本書,4.0,跨域科普名作,原名 Algorithms to Live By，演算法思維應用的高評價科普,推測,中,調劑,,0101-01-01 00:00:00
 拒看新聞的生活藝術,Rolf Dobelli,,3.0,名家爭議小品,原名 Stop Reading the News，戒新聞主張，輕量挑釁,推測,中,調劑,,0101-01-01 00:00:00
-生活的藝術,Rolf Dobelli,紙本書,2.0,暢銷/好評學科佳作,綜合多項心理學研究的思考手冊，在大眾書市極為成功，適合快速參閱。,推測,輕,調劑,,0101-01-01 00:00:00
+生活的藝術,Rolf Dobelli,紙本書,2.0,暢銷/好評學科佳作,綜合多項心理學研究的思考手冊，在大眾書市極為成功，適合快速參閱。,推測,輕,調劑,read,0101-01-01 00:00:00
 行為的藝術,Rolf Dobelli,紙本書,3.0,認知偏誤綜述,原名 Die Kunst des klugen Handelns，暢銷綜述非原創,推測,中,調劑,,0101-01-01 00:00:00
 思考的藝術,Rolf Dobelli,,3.0,認知偏誤綜述,原名 Die Kunst des klaren Denkens，現象級暢銷綜述,推測,中,調劑,,0101-01-01 00:00:00
 天才的責任(上),Ray Monk,紙本書,5.0,學科經典,公認最權威的維根斯坦傳記，哲學傳記類正典，獲 Duff Cooper Prize,推測,重,調劑,skim,0101-01-01 00:00:00
@@ -980,7 +980,6 @@ How to Read like a Professor,Thomas C. Foster,#台版、📚文學導論、1. th
 與克爾凱郭爾一起守護激情,Damien Clerget-Gurnaud,#中譯、2. philosophy,3.0,哲學入門,法國哲學家入門系列，存在主義先驅導讀,推測,中,調劑,,2025-11-10 07:51:57.666007
 多謝不閱,Dubravka Ugrešić,#中譯、1. BoB,4.0,流亡作家文論,克羅埃西亞流亡作家，歐洲文學獎得主，文學批評犀利獨特,推測,輕,調劑,,2025-11-10 08:05:16.403476
 喬凡尼的房間,James A. Baldwin,#台版、1. fiction、#PDF、📚fundamental reading list,5.0,學科經典,美國文學正典，Baldwin最重要作品之一，酷兒文學里程碑。原書名：Giovanni's Room,推測,中,調劑,,2025-11-10 08:05:16.536532
-道林·格雷的畫像,Oscar Wilde,#中譯、1. classic、📚fundamental reading list,5.0,學科經典,唯美主義文學經典，Wilde唯一長篇（另一版本）。原書名：The Picture of Dorian Gray,推測,中,調劑,,2025-11-10 08:05:16.567127
 認知覺醒：開啟自我改變的原動力,周嶺,#中譯、4. self-dev,3.0,中國自助暢銷,周嶺認知類自助暢銷，綜述性質,推測,輕,調劑,DNF,2025-11-10 08:05:16.581466
 經濟學的40堂公開課,Niall Kishtainy,#台版、2. sociology/science,4.0,經濟學入門佳作,Yale 小歷史系列，LSE 經濟史學家著作，經濟學通識入門,推測,中,調劑,,2025-11-10 08:05:16.594244
 那時候，我只剩下勇敢,Cheryl Strayed,#台版、1. bio、#PDF,5.0,回憶錄經典,原名 Wild，太平洋屋脊步道徒步回憶錄，改編電影,推測,中,調劑,,2025-11-10 08:05:16.610808
@@ -1275,7 +1274,7 @@ Critical Thinking Skills: Developing Effective Analysis and Argument,Stella Cott
 "Shakespeare's Sonnets, Retold: Classic Love Poems with a Modern Twist",William Shakespeare & James Anthony,1. classic、#原文書,2.0,衍生作品,原名 Shakespeare's Sonnets，Retold（2018），James Anthony 把莎士比亞十四行詩改寫成現代英文，附原詩對照、Stephen Fry 作序；原詩為正典，改寫本屬普及讀物,推測,重,主線,,2026-10-14 01:29:56.768154
 全美最強教授的17堂論文寫作必修課,Gerald Graff & Cathy Birkenstein,,4.0,美國大學寫作課標準教材,原名 They Say / I Say（2006，已出至第五版），以句型模板教學術論證寫作，是美國大學寫作課最常用的教材之一，銷量逾百萬冊,確知,中,主線,reading,2026-10-14 01:29:57.583609
 幻影書,Paul Auster,,4.0,當代美國文學名家代表作,原名 The Book of Illusions（2002），奧斯特談默片導演與喪親之痛的長篇，獲多家媒體年度選書、書評普遍譽為其後期最佳作品之一,確知,中,主線,,2026-10-14 01:29:58.530886
-理性與感性,Jane Austen,,5.0,英國文學正典,原名 Sense and Sensibility（1811），奧斯汀首部出版的長篇小說，英國小說正典必讀作品，多次改編為影視（1995 年李安電影獲奧斯卡）,確知,重,主線,,2026-10-14 01:30:01.005526
+理性與感性,Jane Austen,,5.0,英國文學正典,原名 Sense and Sensibility（1811），奧斯汀首部出版的長篇小說，英國小說正典必讀作品，多次改編為影視（1995 年李安電影獲奧斯卡）,確知,重,主線,read,2026-10-14 01:30:01.005526
 花錢的藝術：打造富足人生的金錢心理學,Morgan Housel,,2.0,流行理財暢銷書,原名 The Art of Spending Money（2025），《金錢心理學》作者續作，談消費與滿足感；屬大眾理財讀物，暢銷但非經典,推測,輕,調劑,,2026-10-14 01:30:01.395916
 蘿莉塔,Vladimir Nabokov,,5.0,二十世紀文學正典,原名 Lolita（1955），納博科夫最著名的小說，入選 Modern Library 百大英語小說第 4 名、Time 百大小說，以語言技藝與不可靠敘事者聞名，題材至今具爭議,確知,重,調劑,,2026-10-14 01:30:01.818536
 論證是一門學問,Anthony Weston,,4.0,論證寫作經典入門,原名 A Rulebook for Arguments（第五版），以短小規則講解論證寫作，美國大學批判思考與寫作課長年採用，譯成十餘種語言,確知,中,主線,skim,2026-10-14 01:30:01.920957
@@ -1359,7 +1358,7 @@ Paris in Our View: Poems Selected by Shakespeare and Company,Shakespeare ＆ Com
 魔山（上下）,Thomas Mann,紙本書、1. classic,5.0,西方正典,托瑪斯·曼代表作（Der Zauberberg，1924），二十世紀德語小說正典、諾貝爾得主核心作品,確知,重,調劑,,0101-01-01 00:00:00
 浮士德博士,Thomas Mann,紙本書、1. classic,5.0,西方正典,托瑪斯·曼晚年巨著（Doktor Faustus，1947），以作曲家寓言德國命運；彭淮棟譯本備受推崇,確知,重,調劑,,0101-01-01 00:00:00
 莎士比亞戲劇故事集,Charles Lamb & Mary Lamb,紙本書、1. classic,4.0,經典改寫,蘭姆姊弟將莎劇改寫為散文故事（Tales from Shakespeare，1807），兩百年來的莎士比亞入門經典,確知,中,主線,,0101-01-01 00:00:00
-傲慢與偏見,Jane Austen,紙本書、1. classic,5.0,西方正典,奧斯汀代表作（Pride and Prejudice，1813），英國小說正典,確知,中,調劑,,0101-01-01 00:00:00
+傲慢與偏見,Jane Austen,紙本書、1. classic,5.0,西方正典,奧斯汀代表作（Pride and Prejudice，1813），英國小說正典,確知,中,調劑,read,0101-01-01 00:00:00
 單身,Christopher Isherwood,紙本書、1. classic,4.0,現代經典小說,伊薛伍德代表作（A Single Man，1964），同志文學經典，湯姆·福特改編電影,確知,中,調劑,,0101-01-01 00:00:00
 黑王子,Iris Murdoch,紙本書、1. classic,4.0,名家代表作,梅鐸獲 James Tait Black 獎之作（The Black Prince，1973），二十世紀英國小說名作,確知,中,調劑,,0101-01-01 00:00:00
 聖人與學者,Terry Eagleton,1. fiction、紙本書,3.0,學者小說,伊格頓唯一長篇小說（Saints and Scholars，1987），虛構維根斯坦與愛爾蘭革命者相遇，名氣遠不如其理論著作,推測,中,調劑,,0101-01-01 00:00:00
@@ -1380,7 +1379,7 @@ The Common Reader,Virginia Woolf,1. BoB、紙本書,4.0,名家閱讀經典,吳�
 人類理智研究,David Hume,2. philosophy、紙本書,5.0,哲學正典,休謨知識論代表作（An Enquiry Concerning Human Understanding，1748），經驗論哲學正典,確知,重,調劑,,0101-01-01 00:00:00
 人生的智慧,Arthur Schopenhauer,2. philosophy、紙本書,4.0,哲學名家普及,叔本華《附錄與補遺》中的人生格言（Aphorismen zur Lebensweisheit，1851），流傳最廣的叔本華作品,確知,中,調劑,,0101-01-01 00:00:00
 Frankenstein,Mary Shelley,紙本書、1. classic,5.0,西方正典,雪萊《科學怪人》原文（1818），科幻與哥德小說正典；Norton Library 版,確知,重,主線,,0101-01-01 00:00:00
-格雷的畫像,Oscar Wilde,紙本書、1. classic,,,,,中,調劑,,0101-01-01 00:00:00
+格雷的畫像,Oscar Wilde,紙本書、1. classic,5.0,學科經典,唯美主義文學經典，Wilde唯一長篇。原書名：The Picture of Dorian Gray,推測,中,調劑,,0101-01-01 00:00:00
 華氏451度,Ray Bradbury,紙本書、1. classic,5.0,科幻正典,布萊伯利反烏托邦經典（Fahrenheit 451，1953），與《一九八四》並列焚書寓言,確知,中,調劑,,0101-01-01 00:00:00
 悲傷長了翅膀,Max Porter,1. fiction、紙本書,4.0,獲獎文學新作,Grief Is the Thing with Feathers（2015），獲 International Dylan Thomas Prize，談喪親之痛的詩化小說,確知,中,調劑,,0101-01-01 00:00:00
 群山淡景,石黑一雄 (Kazuo Ishiguro),1. fiction、紙本書,4.0,名家處女作,石黑一雄首部長篇（A Pale View of Hills，1982），獲 Winifred Holtby 獎，2025 年改編電影,確知,中,調劑,,0101-01-01 00:00:00
@@ -1400,7 +1399,7 @@ On the Road,Jack Kerouac,紙本書、1. classic,5.0,美國文學正典,垮掉的
 蝗蟲之年（上下）,Terry Hayes,1. fiction、紙本書,3.0,暢銷驚悚,《朝聖者》作者睽違十年續作（The Year of the Locust，2023），類型小說暢銷作,確知,輕,調劑,,0101-01-01 00:00:00
 詩人里卡多逝世那一年,José Saramago,1. fiction、紙本書,5.0,諾貝爾得主代表作,薩拉馬戈代表作之一（O Ano da Morte de Ricardo Reis，1984），向佩索亞致敬的後設小說,確知,中,調劑,,0101-01-01 00:00:00
 愛的教育,Edmondo De Amicis,紙本書、1. classic,4.0,兒童文學經典,義大利兒童文學經典（Cuore，1886），百年來華文世界最普及的翻譯讀物之一,確知,中,調劑,,0101-01-01 00:00:00
-曠野的聲音,Marlo Morgan,1. fiction、紙本書,2.0,爭議暢銷書,Mutant Message Down Under（1991），以真實經歷包裝的小說，遭澳洲原住民團體批評杜撰與文化挪用,確知,輕,調劑,,0101-01-01 00:00:00
+曠野的聲音,Marlo Morgan,1. fiction、紙本書,2.0,爭議暢銷書,Mutant Message Down Under（1991），以真實經歷包裝的小說，遭澳洲原住民團體批評杜撰與文化挪用,確知,輕,調劑,read,0101-01-01 00:00:00
 十月堂舊書事（1–3）,兒島青,1. BoB、紙本書,3.0,題材漫畫,以舊書店為舞台的日本漫畫（ほんならうるほど），書與愛書人主題,推測,輕,調劑,,0101-01-01 00:00:00
 從前從前，有間古書店,Oliver Darkshire,1. BoB、紙本書,3.0,書店隨筆,倫敦古書店 Henry Sotheran 店員回憶（Once Upon a Tome，2022），英國書評好評的幽默書業隨筆,確知,輕,調劑,,0101-01-01 00:00:00
 賣書成癡的真心告白,Martin Latham,1. BoB、紙本書,3.0,書店隨筆,坎特伯里水石書店店長的書業文化史（The Bookseller's Tale，2020），英國書評推薦,確知,輕,調劑,,0101-01-01 00:00:00
