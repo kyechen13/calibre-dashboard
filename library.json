@@ -116,7 +116,9 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "",
   "cover": "covers/14.jpg"
  },
@@ -159,7 +161,7 @@
  {
   "id": 17,
   "title": "生時間：高績效時間管理術",
-  "authors": "Jake Knapp| John Zeratsky",
+  "authors": "Jake Knapp & John Zeratsky",
   "tags": "#台版、4. self-dev",
   "pubdate": "0101-01-01",
   "date_added": "2022-08-21 10:23:34.828728",
@@ -312,7 +314,7 @@
  {
   "id": 34,
   "title": "阿共打來怎麼辦",
-  "authors": "王立| 沈伯洋",
+  "authors": "王立 & 沈伯洋",
   "tags": "#台版、2. monde、2. monde/Taiwan",
   "pubdate": "2021-12-27",
   "date_added": "2022-09-13 05:16:31.016484",
@@ -356,7 +358,9 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "read",
   "cover": "covers/36.jpg"
  },
@@ -484,7 +488,7 @@
  {
   "id": 51,
   "title": "被討厭的勇氣",
-  "authors": "岸見一郎| 古賀史健",
+  "authors": "岸見一郎 & 古賀史健",
   "tags": "#台版、2. mind",
   "pubdate": "2016-04-05",
   "date_added": "2022-09-30 07:56:39.348142",
@@ -698,7 +702,9 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "",
   "cover": "covers/68.jpg"
  },
@@ -1591,7 +1597,7 @@
  {
   "id": 165,
   "title": "奧本海默",
-  "authors": "Kai Bird| Martin J. Sherwin",
+  "authors": "Kai Bird & Martin J. Sherwin",
   "tags": "#台版、1. bio",
   "pubdate": "2021-12-10",
   "date_added": "2023-08-28 05:08:29.600401",
@@ -1642,7 +1648,7 @@
  {
   "id": 172,
   "title": "私人圖書館員",
-  "authors": "Marie Benedict| Victoria Christopher Murray",
+  "authors": "Marie Benedict & Victoria Christopher Murray",
   "tags": "#台版、1. fiction",
   "pubdate": "2024-04-20",
   "date_added": "2024-04-20 03:54:49.746416",
@@ -2258,7 +2264,7 @@
  {
   "id": 221,
   "title": "太多值得思考的事物：索爾·貝婁散文選 1940-2000",
-  "authors": "Saul Bellow| Benjamin Taylor",
+  "authors": "Saul Bellow & Benjamin Taylor",
   "tags": "#中譯、1. BoB",
   "pubdate": "2020-12-31",
   "date_added": "2024-05-24 12:54:57.710406",
@@ -2445,7 +2451,7 @@
  {
   "id": 239,
   "title": "我如何真確理解世界：漢斯．羅斯林的人生思辨",
-  "authors": "Hans Rosling| Fanny Härgestam",
+  "authors": "Hans Rosling & Fanny Härgestam",
   "tags": "#台版、1. bio",
   "pubdate": "2020-01-02",
   "date_added": "2024-05-24 12:56:11.567597",
@@ -2619,7 +2625,7 @@
  {
   "id": 249,
   "title": "像史家一般閱讀",
-  "authors": "Sam Wineburg、Daisy Martin & Chauncey Monte-Sano",
+  "authors": "Chauncey Monte-Sano & Sam Wineburg & Daisy Martin",
   "tags": "#台版、2. methodology、📚歷史導論、#PDF",
   "pubdate": "0101-01-01",
   "date_added": "2024-05-24 12:58:21.814663",
@@ -2653,7 +2659,7 @@
  {
   "id": 251,
   "title": "研究的起點：從自我出發，寫一個對你（和世界）意義重大的研究計畫",
-  "authors": "Thomas S.Mullaney| Christopher Rea",
+  "authors": "Thomas S.Mullaney & Christopher Rea",
   "tags": "#台版、2. methodology",
   "pubdate": "0101-01-01",
   "date_added": "2024-05-24 12:58:22.136560",
@@ -2757,7 +2763,7 @@
  {
   "id": 257,
   "title": "非暴力溝通",
-  "authors": "Marshall B. Rosenberg| Arun Gandhi",
+  "authors": "Marshall B. Rosenberg & Arun Gandhi",
   "tags": "#中譯、3. communication",
   "pubdate": "2015-12-31",
   "date_added": "2024-05-24 13:18:27.948669",
@@ -2842,7 +2848,7 @@
  {
   "id": 263,
   "title": "一流的人如何駕馭自我：管理熱情、引導熱情，激發出我們最好的一面",
-  "authors": "Brad Stulberg| Steve Magness",
+  "authors": "Brad Stulberg & Steve Magness",
   "tags": "#台版、4. self-dev",
   "pubdate": "2022-06-15",
   "date_added": "2024-05-24 13:18:28.454496",
@@ -2872,23 +2878,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/264.jpg"
- },
- {
-  "id": 267,
-  "title": "安靜，就是力量：內向者如何發揮積極的力量",
-  "authors": "Susan Cain",
-  "tags": "#台版、4. self-dev",
-  "pubdate": "2019-11-21",
-  "date_added": "2024-05-24 13:18:28.834015",
-  "quality_rating": 5.0,
-  "rating_label": "文化現象級",
-  "key_review": "原名 Quiet，TED 演講逾 3000 萬觀看，改變內向者文化對話",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/267.jpg"
  },
  {
   "id": 269,
@@ -3016,7 +3005,7 @@
  {
   "id": 277,
   "title": "這一次，我們不再逃避煩惱",
-  "authors": "Julian Baggini| Antonia Macaro",
+  "authors": "Julian Baggini & Antonia Macaro",
   "tags": "#台版、2. philosophy",
   "pubdate": "2022-03-14",
   "date_added": "2024-05-24 13:20:17.844317",
@@ -3290,7 +3279,7 @@
  {
   "id": 293,
   "title": "向下扎根！德國最受歡迎的思辨讀本系列 1～7",
-  "authors": "Christine Schulz-Reiss| Burkhard Weitz| Winand von Petersdorff",
+  "authors": "Christine Schulz-Reiss & Burkhard Weitz & Winand von Petersdorff",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2024-05-24 13:20:20.946486",
@@ -3409,7 +3398,7 @@
  {
   "id": 300,
   "title": "時代如何轉了彎：蔡英文與臺灣轉型八年",
-  "authors": "張惠菁、吳錦勳、李桐豪",
+  "authors": "李桐豪 & 張惠菁 & 吳錦勳",
   "tags": "#台版、2. monde、2. monde/Taiwan",
   "pubdate": "0101-01-01",
   "date_added": "2024-05-24 13:21:24.794628",
@@ -3681,7 +3670,7 @@
  {
   "id": 325,
   "title": "程序員修煉之道：通向務實的最高境界",
-  "authors": "David Thomas| Andrew Hunt",
+  "authors": "David Thomas & Andrew Hunt",
   "tags": "#中譯、5. coding",
   "pubdate": "2020-03-31",
   "date_added": "2022-01-19 16:00:00",
@@ -3902,7 +3891,7 @@
  {
   "id": 345,
   "title": "辛波絲卡：詩、有紀念性的破銅爛鐵，以及好友和夢",
-  "authors": "Anna Bikont| Joanna Szczęsna",
+  "authors": "Anna Bikont & Joanna Szczęsna",
   "tags": "#台版、1. bio",
   "pubdate": "2023-02-02",
   "date_added": "2024-05-30 07:29:13.206541",
@@ -4297,7 +4286,7 @@
  {
   "id": 374,
   "title": "思辨與立場：生活中無處不在的批判性思維工具",
-  "authors": "Richard Paul| Linda Elder",
+  "authors": "Richard Paul & Linda Elder",
   "tags": "#中譯、2. methodology",
   "pubdate": "2016-08-31",
   "date_added": "2024-05-30 08:34:36.362187",
@@ -4543,7 +4532,7 @@
  {
   "id": 388,
   "title": "米榭．塞荷的泛托邦：從溝通信使荷米斯到一手掌握世界的拇指姑娘，法國當代哲學大師的跨界預見",
-  "authors": "Michel Serres| Martin Legros| Sven Ortoli",
+  "authors": "Michel Serres & Martin Legros & Sven Ortoli",
   "tags": "#台版、2. philosophy",
   "pubdate": "2019-06-27",
   "date_added": "2024-05-31 11:13:43.862619",
@@ -4732,7 +4721,7 @@
  {
   "id": 399,
   "title": "如何閱讀一本書",
-  "authors": "Mortimer J. Adler| Charles Van Doren",
+  "authors": "Mortimer J. Adler & Charles Van Doren",
   "tags": "#台版、1. BoB",
   "pubdate": "2016-01-01",
   "date_added": "2022-11-06 09:05:40.637000",
@@ -5196,7 +5185,7 @@
  {
   "id": 430,
   "title": "密涅瓦的思考習慣訓練",
-  "authors": "李佳達| 劉劭穎. 黃禮宏",
+  "authors": "李佳達 & 劉劭穎 & 黃禮宏",
   "tags": "#台版、2. methodology",
   "pubdate": "0101-01-01",
   "date_added": "2024-06-17 13:21:04.752029",
@@ -5657,7 +5646,7 @@
  {
   "id": 474,
   "title": "何處安居？法國哲學大師布魯諾．拉圖最後十二堂課",
-  "authors": "Bruno Latour| Nicolas Truong",
+  "authors": "Bruno Latour & Nicolas Truong",
   "tags": "#台版、2. sociology/science",
   "pubdate": "2024-05-30",
   "date_added": "2024-07-06 06:16:20.988969",
@@ -5929,7 +5918,7 @@
  {
   "id": 498,
   "title": "圖書館生滅史",
-  "authors": "Andrew Pettegree| Arthur der Weduwen",
+  "authors": "Andrew Pettegree & Arthur der Weduwen",
   "tags": "#台版、1. BoB",
   "pubdate": "0101-01-01",
   "date_added": "2024-07-06 07:22:52.764377",
@@ -6048,7 +6037,7 @@
  {
   "id": 506,
   "title": "讓思考變得可見",
-  "authors": "Ron Ritchhart| Mark Church| Karin Morrison",
+  "authors": "Ron Ritchhart & Mark Church & Karin Morrison",
   "tags": "#台版、2. methodology",
   "pubdate": "2018-10-28",
   "date_added": "2024-07-06 07:22:54.354244",
@@ -6150,7 +6139,7 @@
  {
   "id": 513,
   "title": "起床後的黃金1小時：揭開64位成功人士培養高效率的祕密時光，從他們的創意晨型活動中，建立屬於自己的高生產力、高抗壓生活習慣",
-  "authors": "Benjamin Spall| Michael Xander",
+  "authors": "Benjamin Spall & Michael Xander",
   "tags": "#台版、4. self-dev",
   "pubdate": "2019-07-04",
   "date_added": "2024-07-08 09:46:18.967938",
@@ -6335,23 +6324,6 @@
   "cover": "covers/584.jpg"
  },
  {
-  "id": 586,
-  "title": "相約星期二",
-  "authors": "Mitch Albom",
-  "tags": "#中譯、1. bio",
-  "pubdate": "2016-07-13",
-  "date_added": "2024-08-12 06:53:40.411423",
-  "quality_rating": 4.0,
-  "rating_label": "優秀回憶錄",
-  "key_review": "暢銷千萬冊，生命教育經典，奧普拉推薦",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/586.jpg"
- },
- {
   "id": 589,
   "title": "The Fallacy Detective: Thirty-Eight Lessons on How to Recognize Bad Reasoning",
   "authors": "Nathaniel Bluedorn & Hans Bluedorn & Rob Corley & Tim Hodge",
@@ -6390,7 +6362,7 @@
  {
   "id": 592,
   "title": "The Definitive Book of BODY LANGUAGE",
-  "authors": "Pease| Barbara & Pease| Allan",
+  "authors": "Barbara Pease & Allan Pease",
   "tags": "3. communication、#LLMs 翻譯",
   "pubdate": "2008-11-11",
   "date_added": "2024-09-16 09:00:21.341192",
@@ -6604,14 +6576,16 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "read",
   "cover": "covers/608.jpg"
  },
  {
   "id": 610,
   "title": "超預期壽命Ⅰ+Ⅱ冊",
-  "authors": "Peter Attia| Bill Gifford",
+  "authors": "Peter Attia & Bill Gifford",
   "tags": "#台版、3. health",
   "pubdate": "2024-09-20",
   "date_added": "2024-11-13 02:01:25.882530",
@@ -6832,7 +6806,7 @@
  {
   "id": 627,
   "title": "臺灣漫遊錄",
-  "authors": "青山千鶴子| 楊双子",
+  "authors": "楊双子",
   "tags": "#台版、1. fiction",
   "pubdate": "2020-04-01",
   "date_added": "2024-12-10 05:24:29.253694",
@@ -6917,7 +6891,7 @@
  {
   "id": 636,
   "title": "做書的人：探訪十家韓國獨立出版社快樂的生存之道",
-  "authors": "陳雨汝、廖建華",
+  "authors": "陳雨汝 & 廖建華",
   "tags": "#台版、1. BoB",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-08 05:13:06.943102",
@@ -7036,7 +7010,7 @@
  {
   "id": 646,
   "title": "哲學家的工具箱",
-  "authors": "Julian Baggini| Peter S. Fosl",
+  "authors": "Julian Baggini & Peter S. Fosl",
   "tags": "#台版、2. philosophy",
   "pubdate": "2023-07-24",
   "date_added": "2025-01-08 05:13:07.176516",
@@ -7046,14 +7020,16 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "",
   "cover": "covers/646.jpg"
  },
  {
   "id": 647,
   "title": "為什麼我們製造出玻璃心世代？：本世紀最大規模心理危機，看美國高等教育的「安全文化」如何讓下一代變得脆弱、反智、反民主",
-  "authors": "Jonathan Haidt| Greg Lukianoff",
+  "authors": "Jonathan Haidt & Greg Lukianoff",
   "tags": "#台版、2. sociology/science、📚人為什麼反智",
   "pubdate": "2018-12-15",
   "date_added": "2025-01-08 05:13:07.200984",
@@ -7121,7 +7097,7 @@
  {
   "id": 651,
   "title": "從0到1",
-  "authors": "Peter Thiel| Blake Masters",
+  "authors": "Peter Thiel & Blake Masters",
   "tags": "#台版、4. self-dev",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-08 05:13:07.281113",
@@ -7223,7 +7199,7 @@
  {
   "id": 658,
   "title": "語言與人生：在說與聽之間，語言如何形塑人類思想、引發行動決策和價值判斷？（全新增訂版）",
-  "authors": "S.I. Hayakawa| Alan R. Hayakawa",
+  "authors": "S.I. Hayakawa & Alan R. Hayakawa",
   "tags": "#台版、3. language",
   "pubdate": "2014-04-29",
   "date_added": "2025-01-08 05:13:07.466847",
@@ -7699,7 +7675,7 @@
  {
   "id": 695,
   "title": "為什麼偉大不能被計劃：對創意、創新和創造的自由探索",
-  "authors": "Kenneth O. Stanley| Joel Lehman",
+  "authors": "Kenneth O. Stanley & Joel Lehman",
   "tags": "#中譯、1. non-fiction/紀實",
   "pubdate": "2023-03-31",
   "date_added": "2025-02-13 11:05:15.964788",
@@ -7869,7 +7845,7 @@
  {
   "id": 755,
   "title": "筆記的方法",
-  "authors": "劉少楠|劉白光",
+  "authors": "劉少楠 & 劉白光",
   "tags": "#中譯、2. methodology",
   "pubdate": "0101-01-01",
   "date_added": "2025-02-21 04:54:55.856095",
@@ -7988,7 +7964,7 @@
  {
   "id": 763,
   "title": "表象與本質：類比，思考之源和思維之火",
-  "authors": "Douglas Hofstadter| Emmanuel Sander",
+  "authors": "Douglas Hofstadter & Emmanuel Sander",
   "tags": "#中譯、2. sociology/science",
   "pubdate": "2018-11-30",
   "date_added": "2025-02-26 02:32:50.737743",
@@ -8005,7 +7981,7 @@
  {
   "id": 764,
   "title": "哥德爾、艾舍爾、巴赫",
-  "authors": "Douglas Hofstadter| Emmanuel Sander",
+  "authors": "Douglas Hofstadter & Emmanuel Sander",
   "tags": "#中譯、2. sociology/science",
   "pubdate": "1997-05-15",
   "date_added": "2025-02-26 02:39:09.971969",
@@ -8056,7 +8032,7 @@
  {
   "id": 767,
   "title": "世界哲學史1：古代篇Ⅰ 哲學的起源：從智慧到愛智",
-  "authors": "中島隆博、納富信留、柴田大輔、高井啟介、赤松明彥、松浦和也、栗原裕次、稻村一隆、荻原理、金澤修、篠原雅武、齋藤憲",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8073,7 +8049,7 @@
  {
   "id": 768,
   "title": "世界哲學史9：別冊 開啟未來的哲學：回顧與前瞻",
-  "authors": "山內志朗、中島隆博、納富信留、津崎良典、井川義次、佐藤紀子、志田泰盛、野元晉、頼住光子、乗松亨平、岡田温司、永井晉、藤原辰史、伊達聖伸、島村一平、神島裕子",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8090,7 +8066,7 @@
  {
   "id": 769,
   "title": "世界哲學史8：現代篇 全球化時代的哲學：現代與後現代的對話",
-  "authors": "伊藤邦武| 山內志朗| 中島隆博|納富信留| 柘植尚則| 西村正秀| 王寺賢太| 山口雅廣| 西川秀和| 長田藏人| 岡崎弘樹| 石井剛|高山大毅| 久米曉| 松田毅| 戶田剛文| 三谷尚澄| 橋爪大三郎",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8107,7 +8083,7 @@
  {
   "id": 770,
   "title": "世界哲學史7：近代篇Ⅱ 近代哲學的演進：自由與歷史",
-  "authors": "伊藤邦武| 山內志朗| 中島隆博|納富信留| 柘植尚則| 西村正秀| 王寺賢太| 山口雅廣| 西川秀和| 長田藏人| 岡崎弘樹| 石井剛|高山大毅| 久米曉| 松田毅| 戶田剛文| 三谷尚澄| 橋爪大三郎",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8124,7 +8100,7 @@
  {
   "id": 771,
   "title": "世界哲學史2：古代篇Ⅱ 世界哲學的誕生：建立與發展",
-  "authors": "中島隆博、納富信留、近藤智彥、戶田聰、下田正弘、渡邊義浩、青木健、西村洋平、土橋茂樹、出村和彦、出村宮子、中西恭子、塚原東吾",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8141,7 +8117,7 @@
  {
   "id": 772,
   "title": "世界哲學史4：中世紀篇Ⅱ 中世紀哲學的重生：個人的覺醒",
-  "authors": "山內志朗、山口雅廣、本間裕之、小村優太、松根伸治、辻內宣博、垣內景子、蓑輪顯量、志田雅宏、佐藤優、佐佐木亘、小池壽子、秋山學",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8158,7 +8134,7 @@
  {
   "id": 773,
   "title": "世界哲學史6：近代篇Ⅰ 啟蒙時代的思想變革：理性與情感",
-  "authors": "伊藤邦武| 山內志朗| 中島隆博|納富信留| 柘植尚則| 西村正秀| 王寺賢太| 山口雅廣| 西川秀和| 長田藏人| 岡崎弘樹| 石井剛|高山大毅| 久米曉| 松田毅| 戶田剛文| 三谷尚澄| 橋爪大三郎",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8175,7 +8151,7 @@
  {
   "id": 774,
   "title": "世界哲學史3：中世紀篇Ⅰ 中世紀哲學的革命：超越與普遍",
-  "authors": "山內志朗、納富信留、袴田玲、山崎裕子、永嶋哲也、關澤和泉、菊地達也、周藤多紀、志野好伸、片岡啟、阿部龍一、藪本將典、金山彌平、高橋英海、大月康弘",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8192,7 +8168,7 @@
  {
   "id": 775,
   "title": "世界哲學史0：台灣獨家導讀別冊",
-  "authors": "林鎮國| 林遠澤| 黃冠閔",
+  "authors": "林鎮國 & 林遠澤 & 黃冠閔",
   "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "2025-01-02 16:00:00",
@@ -8279,7 +8255,7 @@
  {
   "id": 782,
   "title": "超牢記憶法",
-  "authors": "Peter C. Brown| Henry L. Roediger III| Mark A. McDaniel",
+  "authors": "Peter C. Brown & Henry L. Roediger III & Mark A. McDaniel",
   "tags": "#台版、2. methodology",
   "pubdate": "2016-10-13",
   "date_added": "2025-03-03 11:20:37.769095",
@@ -8347,7 +8323,7 @@
  {
   "id": 786,
   "title": "思辨賽局",
-  "authors": "Dixit| Avinash K.| author",
+  "authors": "Avinash K. Dixit",
   "tags": "#台版、2. methodology、#PDF",
   "pubdate": "2022-12-17",
   "date_added": "2025-03-03 11:37:00.921871",
@@ -8483,7 +8459,7 @@
  {
   "id": 796,
   "title": "世界哲學史5：中世紀篇Ⅲ 巴洛克時代的哲學：新世界的衝擊",
-  "authors": "伊藤邦武| 山內志朗| 中島隆博|納富信留| 柘植尚則| 西村正秀| 王寺賢太| 山口雅廣| 西川秀和| 長田藏人| 岡崎弘樹| 石井剛|高山大毅| 久米曉| 松田毅| 戶田剛文| 三谷尚澄| 橋爪大三郎",
+  "authors": "伊藤邦武 & 山內志朗 & 中島隆博 & 納富信留",
   "tags": "#台版、2. philosophy",
   "pubdate": "2025-02-06",
   "date_added": "2025-01-03 02:13:48.748000",
@@ -8657,7 +8633,7 @@
  {
   "id": 833,
   "title": "一個週末！打造千萬事業：七次創業都成功，創造財富破億！超簡單公式教會你找到需求 × 設計方案 × 持續成長，將收益最大化",
-  "authors": "Noah Kagan| Tahl Raz",
+  "authors": "Noah Kagan & Tahl Raz",
   "tags": "#台版、4. self-dev",
   "pubdate": "0101-01-01",
   "date_added": "2025-04-10 04:13:53.474641",
@@ -8674,7 +8650,7 @@
  {
   "id": 835,
   "title": "The Sovereign Individual - 主權個人（中文重排版）",
-  "authors": "James Dale Davidson| William Rees-Mogg",
+  "authors": "James Dale Davidson & William Rees-Mogg",
   "tags": "#中譯、2. sociology/science",
   "pubdate": "2021-09-10",
   "date_added": "2025-04-10 04:13:53.581146",
@@ -8895,7 +8871,7 @@
  {
   "id": 856,
   "title": "瑞士黑幕：以政治力和金融制度，為名人權貴、超級富豪、獨裁者、特務及天主教會藏匿不法所得的銀行",
-  "authors": "Bastian Obermayer| Frederik Obermaier| Hannes Munzinger",
+  "authors": "Bastian Obermayer & Frederik Obermaier & Hannes Munzinger",
   "tags": "#台版、#PDF、1. non-fiction/紀實",
   "pubdate": "2021-12-11",
   "date_added": "2025-05-13 05:13:15.875820",
@@ -9254,7 +9230,7 @@
  {
   "id": 930,
   "title": "學習如何學習",
-  "authors": "Barbara Oakley、Terrence Joseph Sejnowski、Alistair McConvi lle",
+  "authors": "Barbara Oakley & Terrence Joseph Sejnowski & Alistair McConville",
   "tags": "#台版、2. methodology",
   "pubdate": "0101-01-01",
   "date_added": "2025-05-30 11:47:09.868339",
@@ -9407,7 +9383,7 @@
  {
   "id": 939,
   "title": "Learning how to learn",
-  "authors": "Joseph D. Novak| D. Bob Gowin",
+  "authors": "Joseph D. Novak & D. Bob Gowin",
   "tags": "2. methodology、#LLMs 翻譯",
   "pubdate": "1984-06-14",
   "date_added": "2025-06-03 03:06:53.925000",
@@ -9594,7 +9570,7 @@
  {
   "id": 961,
   "title": "刷新未來：重新想像 AI+HI 智能革命下的商業與變革",
-  "authors": "Satya Nadella | Greg Shaw | Jill Tracie Nichols",
+  "authors": "Satya Nadella & Greg Shaw & Jill Tracie Nichols",
   "tags": "#台版、1. non-fiction/紀實",
   "pubdate": "0101-01-01",
   "date_added": "2025-06-15 08:29:20.661333",
@@ -9624,23 +9600,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/963.jpg"
- },
- {
-  "id": 964,
-  "title": "當呼吸化為空氣",
-  "authors": "Paul Kalanithi",
-  "tags": "#中譯、1. bio",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-06-15 08:29:20.857981",
-  "quality_rating": 4.0,
-  "rating_label": "暢銷回憶錄/醫療人文經典",
-  "key_review": "登上紐約時報暢銷榜首多年，被視為醫療人文寫作經典，獲廣泛媒體與讀者好評",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/964.jpg"
  },
  {
   "id": 965,
@@ -9747,7 +9706,7 @@
  {
   "id": 974,
   "title": "國家為什麼會失敗",
-  "authors": "Daron Acemoglu| James A. Robinson",
+  "authors": "Daron Acemoglu & James A. Robinson",
   "tags": "#台版、2. sociology/science、📚人為什麼反智",
   "pubdate": "2025-05-20",
   "date_added": "2025-06-24 04:23:06.510403",
@@ -10506,25 +10465,6 @@
   "cover": "covers/1032.jpg"
  },
  {
-  "id": 1033,
-  "title": "身體調教聖經",
-  "authors": "Timothy Ferriss",
-  "tags": "3. health",
-  "pubdate": "0101-01-01",
-  "date_added": "0101-01-01 00:00:00",
-  "quality_rating": 3.0,
-  "rating_label": "自我實驗暢銷",
-  "key_review": "原名 The 4-Hour Body，自我實驗式健身暢銷，科學性鬆散",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [
-   "paper book"
-  ],
-  "reading_status": "",
-  "cover": "covers/1033.jpg"
- },
- {
   "id": 1034,
   "title": "賺錢，也賺幸福",
   "authors": "Michael LeBoeuf",
@@ -11002,7 +10942,7 @@
  {
   "id": 1059,
   "title": "字型散步",
-  "authors": "柯志杰| 蘇煒翔",
+  "authors": "柯志杰 & 蘇煒翔",
   "tags": "3. aesthetic/design",
   "pubdate": "0101-01-01",
   "date_added": "0101-01-01 00:00:00",
@@ -12704,7 +12644,7 @@
  {
   "id": 1150,
   "title": "不平等優勢創業",
-  "authors": "Ash Ali| Hasan Kubba",
+  "authors": "Ash Ali & Hasan Kubba",
   "tags": "4. self-dev",
   "pubdate": "0101-01-01",
   "date_added": "0101-01-01 00:00:00",
@@ -12762,7 +12702,7 @@
   "id": 1153,
   "title": "我們如何思考",
   "authors": "John Dewey",
-  "tags": "2. philosophy",
+  "tags": "#台版、2. philosophy",
   "pubdate": "0101-01-01",
   "date_added": "0101-01-01 00:00:00",
   "quality_rating": 5.0,
@@ -12831,25 +12771,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/1156.jpg"
- },
- {
-  "id": 1157,
-  "title": "生活的藝術",
-  "authors": "Rolf Dobelli",
-  "tags": "2. methodology",
-  "pubdate": "0101-01-01",
-  "date_added": "0101-01-01 00:00:00",
-  "quality_rating": 2.0,
-  "rating_label": "暢銷/好評學科佳作",
-  "key_review": "綜合多項心理學研究的思考手冊，在大眾書市極為成功，適合快速參閱。",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [
-   "paper book"
-  ],
-  "reading_status": "read",
-  "cover": "covers/1157.jpg"
  },
  {
   "id": 1158,
@@ -12966,25 +12887,6 @@
   "cover": "covers/1163.jpg"
  },
  {
-  "id": 1164,
-  "title": "哲學家的工具箱",
-  "authors": "Julian Baggini",
-  "tags": "2. philosophy",
-  "pubdate": "0101-01-01",
-  "date_added": "0101-01-01 00:00:00",
-  "quality_rating": 3.0,
-  "rating_label": "暢銷好評",
-  "key_review": "",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [
-   "paper book"
-  ],
-  "reading_status": "",
-  "cover": "covers/1164.jpg"
- },
- {
   "id": 1165,
   "title": "質疑所謂理所當然的事",
   "authors": "Christine Schulz-Reiss",
@@ -13021,25 +12923,6 @@
   ],
   "reading_status": "",
   "cover": "covers/1166.jpg"
- },
- {
-  "id": 1167,
-  "title": "令人神往的靜坐開悟",
-  "authors": "Robert Wright",
-  "tags": "2. mind",
-  "pubdate": "0101-01-01",
-  "date_added": "0101-01-01 00:00:00",
-  "quality_rating": 3.0,
-  "rating_label": "暢銷好評",
-  "key_review": "暢銷科普哲學書，結合佛學與演化心理學，通俗讀物非學術著作",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [
-   "paper book"
-  ],
-  "reading_status": "",
-  "cover": "covers/1167.jpg"
  },
  {
   "id": 1168,
@@ -13264,25 +13147,6 @@
   "cover": "covers/1179.jpg"
  },
  {
-  "id": 1180,
-  "title": "原子習慣",
-  "authors": "James Clear",
-  "tags": "4. self-dev",
-  "pubdate": "0101-01-01",
-  "date_added": "0101-01-01 00:00:00",
-  "quality_rating": 4.0,
-  "rating_label": "習慣領域代表作",
-  "key_review": "原名 Atomic Habits，習慣養成的現象級定調書",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [
-   "paper book"
-  ],
-  "reading_status": "",
-  "cover": "covers/1180.jpg"
- },
- {
   "id": 1181,
   "title": "為什麼我們這樣生活，那樣工作?",
   "authors": "Charles Duhigg",
@@ -13357,25 +13221,6 @@
   ],
   "reading_status": "",
   "cover": "covers/1184.jpg"
- },
- {
-  "id": 1185,
-  "title": "深度工作力",
-  "authors": "Cal Newport",
-  "tags": "2. methodology",
-  "pubdate": "0101-01-01",
-  "date_added": "0101-01-01 00:00:00",
-  "quality_rating": 4.0,
-  "rating_label": "學科經典/正典",
-  "key_review": "現代高效工作理論的奠基之作，其概念已成為數位生產力研究的標準名詞。",
-  "confidence": "推測",
-  "weight": "重",
-  "role": "調劑",
-  "device": [
-   "paper book"
-  ],
-  "reading_status": "",
-  "cover": "covers/1185.jpg"
  },
  {
   "id": 1186,
@@ -13570,7 +13415,7 @@
  {
   "id": 1197,
   "title": "School of Design",
-  "authors": "水野學、古平正義、平林奈緒美、山田英二",
+  "authors": "水野學 & 古平正義 & 平林奈緒美 & 山田英二",
   "tags": "3. aesthetic/design",
   "pubdate": "0101-01-01",
   "date_added": "0101-01-01 00:00:00",
@@ -14888,7 +14733,7 @@
  {
   "id": 1268,
   "title": "真確",
-  "authors": "Hans Rosling| Ola Rosling| Anna Rosling Rönnlund",
+  "authors": "Hans Rosling & Ola Rosling & Anna Rosling Rönnlund",
   "tags": "#台版、2. sociology/science",
   "pubdate": "0101-01-01",
   "date_added": "2025-07-14 07:22:54.522189",
@@ -15075,7 +14920,7 @@
  {
   "id": 1282,
   "title": "身體要你動",
-  "authors": "Kelly Starrett| Juliet Starrett",
+  "authors": "Kelly Starrett & Juliet Starrett",
   "tags": "#台版、3. health",
   "pubdate": "2024-10-17",
   "date_added": "2025-07-25 02:58:46.694705",
@@ -15207,23 +15052,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/1290.jpg"
- },
- {
-  "id": 1291,
-  "title": "禪者的初心",
-  "authors": "鈴木俊隆",
-  "tags": "#中譯、2. mind",
-  "pubdate": "2025-05-14",
-  "date_added": "2025-08-07 04:39:25.039000",
-  "quality_rating": 5.0,
-  "rating_label": "禪學經典",
-  "key_review": "美國禪宗奠基之作，20 世紀百大靈性書籍，影響深遠",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1291.jpg"
  },
  {
   "id": 1292,
@@ -15757,7 +15585,7 @@
  {
   "id": 1334,
   "title": "The Intellectual Life: Its Spirit, Conditions, Methods",
-  "authors": "Sertillanges| A. D.",
+  "authors": "A. D. Sertillanges",
   "tags": "2. methodology、#原文書",
   "pubdate": "2024-08-06",
   "date_added": "2025-09-16 04:21:41.541289",
@@ -16012,7 +15840,7 @@
  {
   "id": 1350,
   "title": "僧侶與哲學家: 父子對談生命意義",
-  "authors": "Matthieu Ricard | Jean-François Revel",
+  "authors": "Matthieu Ricard & Jean-François Revel",
   "tags": "#台版、2. mind",
   "pubdate": "2014-06-14",
   "date_added": "2025-09-29 08:32:11.989790",
@@ -17465,7 +17293,7 @@
  {
   "id": 1467,
   "title": "關鍵詞: 文學、批評與理論導論",
-  "authors": "Andrew Bennett| Nicholas Royle",
+  "authors": "Andrew Bennett & Nicholas Royle",
   "tags": "#中譯、📚文學導論、#PDF、1. theorie litteraire",
   "pubdate": "0101-01-01",
   "date_added": "2025-11-21 10:47:57.399303",
@@ -18028,7 +17856,7 @@
  {
   "id": 1506,
   "title": "川普：交易的藝術",
-  "authors": "Donald Trump| Tony Schwartz",
+  "authors": "Donald Trump & Tony Schwartz",
   "tags": "#台版、1. bio",
   "pubdate": "2025-10-29",
   "date_added": "2026-01-28 04:07:38.899418",
@@ -18181,7 +18009,7 @@
  {
   "id": 1516,
   "title": "自由的窄廊：國家與社會如何決定自由的命運",
-  "authors": "Daron Acemoglu| James A. Robinson",
+  "authors": "Daron Acemoglu & James A. Robinson",
   "tags": "#台版、2. sociology/science",
   "pubdate": "2020-01-12",
   "date_added": "2026-02-04 07:39:39.115866",
@@ -18440,7 +18268,7 @@
  {
   "id": 1535,
   "title": "西洋文學批評史",
-  "authors": "William K. Wimsatt Jr| Cleanth Brooks",
+  "authors": "Cleanth Brooks & William K. Wimsatt Jr",
   "tags": "#台版、📚文學導論、#PDF、1. theorie litteraire",
   "pubdate": "2010-04-01",
   "date_added": "2026-03-02 04:31:52.785262",
@@ -19567,8 +19395,8 @@
  },
  {
   "id": 1622,
-  "title": "源氏物语",
-  "authors": "紫式部| 林文月",
+  "title": "源氏物語",
+  "authors": "紫式部",
   "tags": "#台版、1. classic",
   "pubdate": "2026-04-30",
   "date_added": "2026-05-02 08:00:33.199198",
@@ -19636,7 +19464,7 @@
  {
   "id": 1626,
   "title": "輸掉時間戰爭的方法",
-  "authors": "Amal El-Mohtar| Max Gladstone",
+  "authors": "Amal El-Mohtar & Max Gladstone",
   "tags": "#台版、1. fiction",
   "pubdate": "2025-10-27",
   "date_added": "2026-05-02 08:00:42.098777",
@@ -20490,7 +20318,7 @@
  {
   "id": 1695,
   "title": "我們賴以生存的譬喻",
-  "authors": "George Lakoff、Mark Johnson",
+  "authors": "George Lakoff & Mark Johnson",
   "tags": "#台版、3. language",
   "pubdate": "0101-01-01",
   "date_added": "2026-07-03 04:52:04.885118",
@@ -20543,7 +20371,7 @@
  {
   "id": 1705,
   "title": "文藝學基礎文獻選讀",
-  "authors": "徐岱| 沈語冰",
+  "authors": "徐岱 & 沈語冰",
   "tags": "#中譯、1. theorie litteraire",
   "pubdate": "2007-12-31",
   "date_added": "2026-07-05 06:04:21.766315",
@@ -20560,7 +20388,7 @@
  {
   "id": 1706,
   "title": "文藝學美學方法論",
-  "authors": "胡經之| 王岳川",
+  "authors": "胡經之 & 王岳川",
   "tags": "#PDF、1. theorie litteraire",
   "pubdate": "2023-12-15",
   "date_added": "2026-07-05 06:04:22.014928",
