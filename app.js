@@ -121,7 +121,7 @@ function populateFilterOptions() {
   if (hasBlank) {
     const opt = document.createElement("option");
     opt.value = "__blank__";
-    opt.textContent = "(未標記)";
+    opt.textContent = "(unset)";
     filterStatus.appendChild(opt);
   }
 }
@@ -241,7 +241,7 @@ const statusSelect = document.getElementById("modal-status-select");
 const statusMsg = document.getElementById("modal-status-msg");
 let modalBook = null;
 
-statusSelect.innerHTML = ['<option value="">(未標記)</option>',
+statusSelect.innerHTML = ['<option value="">(unset)</option>',
   ...STATUS_VALUES.map(s => `<option value="${s}">${s}</option>`)].join("");
 
 statusSelect.addEventListener("change", async () => {
