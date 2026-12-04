@@ -20,6 +20,8 @@ const GH = { owner: "kyechen13", repo: "calibre-dashboard", path: "status_overri
 const GH_URL = `https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}`;
 const STATUS_VALUES = ["reading", "TBR", "reread", "read", "skim", "DNF", "pending"];
 const TOKEN_KEY = "ghToken";
+// Calibre 裡存的是中文值，網頁上顯示英文
+const LABELS = { "輕": "Light", "中": "Medium", "重": "Heavy", "主線": "Core", "調劑": "Leisure", "查閱": "Reference" };
 let overrides = {};
 
 function ghHeaders() {
@@ -34,7 +36,7 @@ const b64decode = s => decodeURIComponent(escape(atob(s.replace(/\n/g, ""))));
 async function fetchOverrides() {
   const r = await fetch(`${GH_URL}?ref=${GH.branch}&t=${Date.now()}`, { headers: ghHeaders(), cache: "no-store" });
   if (r.status === 404) return { data: {}, sha: null };
-  if (!r.ok) throw new Error(`讀取狀態檔失敗（${r.status}）`);
+  if (!r.ok) throw new Error(`Failed to load status file (${r.status})`);
   const j = await r.json();
   return { data: JSON.parse(b64decode(j.content) || "{}"), sha: j.sha };
 }
@@ -56,14 +58,14 @@ function applyOverrides() {
 }
 
 async function saveStatus(b, status) {
-  if (!localStorage.getItem(TOKEN_KEY)) throw new Error("請先按 ⚙︎ 設定 token");
+  if (!localStorage.getItem(TOKEN_KEY)) throw new Error("Set a token first (⚙︎)");
   // 先讀最新版再寫；別台裝置剛好同時寫入造成衝突時，重讀再試一次
   for (let attempt = 0; attempt < 2; attempt++) {
     const cur = await fetchOverrides();
     const data = cur.data;
     data[b.id] = { status, title: b.title, at: new Date().toISOString() };
     const body = {
-      message: `狀態：${b.title} → ${status || "（清除）"}`,
+      message: `Status: ${b.title} → ${status || "(unset)"}`,
       content: b64encode(JSON.stringify(data, null, 1) + "\n"),
       branch: GH.branch,
     };
@@ -74,10 +76,10 @@ async function saveStatus(b, status) {
       body: JSON.stringify(body),
     });
     if (r.ok) { overrides = data; return; }
-    if (r.status === 401 || r.status === 403) throw new Error("token 無效或沒有寫入權限");
-    if (r.status !== 409 && r.status !== 422) throw new Error(`儲存失敗（${r.status}）`);
+    if (r.status === 401 || r.status === 403) throw new Error("Invalid token or no write permission");
+    if (r.status !== 409 && r.status !== 422) throw new Error(`Save failed (${r.status})`);
   }
-  throw new Error("儲存衝突，請再試一次");
+  throw new Error("Save conflict, please try again");
 }
 
 function stars(rating) {
@@ -250,11 +252,11 @@ statusSelect.addEventListener("change", async () => {
   const prev = b.reading_status || "";
   const next = statusSelect.value;
   statusSelect.disabled = true;
-  statusMsg.textContent = "儲存中…";
+  statusMsg.textContent = "Saving…";
   try {
     await saveStatus(b, next);
     b.reading_status = next;
-    statusMsg.textContent = "已儲存";
+    statusMsg.textContent = "Saved";
     applyFilters();
   } catch (e) {
     statusSelect.value = prev;
@@ -272,7 +274,7 @@ function openModal(b) {
   document.getElementById("modal-authors").textContent = b.authors;
   document.getElementById("modal-rating").textContent = stars(b.quality_rating);
   document.getElementById("modal-label").textContent = b.rating_label;
-  const reading = [b.weight && `重量：${b.weight}`, b.role && `角色：${b.role}`].filter(Boolean).join("　");
+  const reading = [b.weight && `Weight: ${LABELS[b.weight] || b.weight}`, b.role && `Role: ${LABELS[b.role] || b.role}`].filter(Boolean).join("  ·  ");
   document.getElementById("modal-reading").textContent = reading;
   document.getElementById("modal-review").textContent = b.key_review;
   document.getElementById("modal-tags").textContent = b.tags ? `Tags: ${b.tags}` : "";
@@ -337,7 +339,7 @@ const settings = document.getElementById("settings");
 const tokenInput = document.getElementById("token-input");
 const tokenState = document.getElementById("token-state");
 function showTokenState() {
-  tokenState.textContent = localStorage.getItem(TOKEN_KEY) ? "已設定" : "未設定";
+  tokenState.textContent = localStorage.getItem(TOKEN_KEY) ? "Token set" : "No token";
 }
 document.getElementById("settings-toggle").addEventListener("click", () => {
   settings.classList.toggle("hidden");

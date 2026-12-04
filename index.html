@@ -25,16 +25,16 @@
 
     <select id="filter-weight">
       <option value="">Weight: All</option>
-      <option value="輕">輕</option>
-      <option value="中">中</option>
-      <option value="重">重</option>
+      <option value="輕">Light</option>
+      <option value="中">Medium</option>
+      <option value="重">Heavy</option>
     </select>
 
     <select id="filter-role">
       <option value="">Role: All</option>
-      <option value="主線">主線</option>
-      <option value="調劑">調劑</option>
-      <option value="查閱">查閱</option>
+      <option value="主線">Core</option>
+      <option value="調劑">Leisure</option>
+      <option value="查閱">Reference</option>
     </select>
 
     <select id="sort-key">
@@ -55,10 +55,10 @@
   </div>
 
   <div id="settings" class="hidden">
-    <p>貼上 GitHub fine-grained token（只開這個 repo 的 Contents 讀寫）。只存在這台裝置的瀏覽器裡。</p>
+    <p>Paste a GitHub fine-grained token (Contents read/write on this repo only). Stored only in this browser.</p>
     <input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off">
-    <button id="token-save">儲存</button>
-    <button id="token-clear">清除</button>
+    <button id="token-save">Save</button>
+    <button id="token-clear">Clear</button>
     <span id="token-state"></span>
   </div>
 
@@ -89,6 +89,6 @@
   </div>
 </div>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
