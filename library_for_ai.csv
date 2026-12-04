@@ -574,7 +574,7 @@ Phonetique Progressive du Francais Niveau Debutant,Lucile Charliac,3. language�
 Sketching on Location Manual,Glenn Vilppu,3. aesthetic/design、#原文書,4.0,素描名師教材,動畫業傳奇繪畫教師 Vilppu 的現場速寫教材,推測,,2025-06-24 04:29:19.823339
 死後四十種生活,David Eagleman,#台版、2. philosophy、1. fiction,3.0,暢銷好評,神經科學家的創意短篇，獨特但小眾。原書名：Sum: Forty Tales from the Afterlives,推測,pending,2025-06-24 04:29:19.959163
 子彈思考整理術,Ryder Carroll,#台版、紙本書、4. self-dev,3.0,流行暢銷,原名 The Bullet Journal Method，系統創始人著作，有忠實追隨者,推測,read,2025-06-24 04:29:20.138141
-人生４千個禮拜,Oliver Burkeman,#台版、2. philosophy、4. self-dev,4.0,哲學類佳作,原名 Four Thousand Weeks，NYT 暢銷，時間哲學取向獲高度好評,推測,,2025-06-24 04:29:20.489546
+人生４千個禮拜,Oliver Burkeman,#台版、2. philosophy、紙本書、4. self-dev,4.0,哲學類佳作,原名 Four Thousand Weeks，NYT 暢銷，時間哲學取向獲高度好評,推測,,2025-06-24 04:29:20.489546
 Vilppu Drawing Manual,Glenn Vilppu,3. aesthetic/design、#原文書,4.0,素描名師教材,Vilppu Drawing Manual，業界廣泛使用的人體素描教材,推測,,2025-06-24 04:29:20.636597
 On Confidence,The School Of Life,2. philosophy、#原文書、#LLMs 翻譯,3.0,生活哲學小品,School of Life 小品，精緻但輕量,推測,read,2025-06-24 08:12:04.681629
 虛構集,Jorge Luis Borges,#中譯、1. fiction,5.0,學科經典,世界文學正典，短篇小說藝術之巔峰。原書名：Ficciones,推測,,2025-06-24 08:12:04.724308
@@ -1354,3 +1354,22 @@ Paris in Our View: Poems Selected by Shakespeare and Company,Shakespeare ＆ Com
 達文西傳,Walter Isaacson,紙本書、1. bio,4.0,權威傳記,艾薩克森以達文西七千頁筆記寫成的傳記（*Leonardo da Vinci*,確知,,2026-12-04 06:12:18.222281
 阿拉伯人三千年,Tim Mackintosh-Smith,2. monde、紙本書,4.0,學術普及重要企劃,阿拉伯世界通史（*Arabs: A 3,確知,,2026-12-04 06:12:19.008475
 心向群山：人類如何從畏懼高山，走到迷戀登山,Robert Macfarlane,紙本書、1. non-fiction/紀實,4.0,自然書寫經典,麥克法倫成名作（*Mountains of the Mind*,確知,,2026-12-04 06:12:19.794691
+回憶的餘燼,Julian Barnes,1. fiction、紙本書,4.0,布克獎得獎作,2011 年布克獎得主（*The Sense of an Ending*），談記憶與自欺的中篇傑作，改編電影,確知,,2026-12-04 06:15:52.768509
+時代的噪音,Julian Barnes,1. fiction、紙本書,4.0,名家傳記小說,以蕭士塔高維契為主角的傳記小說（*The Noise of Time*,確知,,2026-12-04 06:15:53.303576
+哈利波特（6）：混血王子的背叛,J. K. Rowling,1. fiction、紙本書,4.0,現代暢銷經典,《哈利波特》第六集（*Half-Blood Prince*,確知,,2026-12-04 06:15:54.074113
+魔山（上下）,Thomas Mann,紙本書、1. classic,5.0,西方正典,托瑪斯·曼代表作（*Der Zauberberg*,確知,,2026-12-04 06:15:54.601031
+浮士德博士,Thomas Mann,紙本書、1. classic,5.0,西方正典,托瑪斯·曼晚年巨著（*Doktor Faustus*,確知,,2026-12-04 06:15:55.117254
+莎士比亞戲劇故事集,Charles Lamb ＆ Mary Lamb,紙本書、1. classic,4.0,經典改寫,蘭姆姊弟將莎劇改寫為散文故事（*Tales from Shakespeare*,確知,,2026-12-04 06:15:55.631402
+傲慢與偏見,Jane Austen,紙本書、1. classic,5.0,西方正典,奧斯汀代表作（*Pride and Prejudice*,確知,,2026-12-04 06:15:56.147662
+單身,Christopher Isherwood,紙本書、1. classic,4.0,現代經典小說,伊薛伍德代表作（*A Single Man*,確知,,2026-12-04 06:15:56.663014
+黑王子,Iris Murdoch,紙本書、1. classic,4.0,名家代表作,梅鐸獲 James Tait Black 獎之作（*The Black Prince*,確知,,2026-12-04 06:15:57.178832
+聖人與學者,Terry Eagleton,1. fiction、紙本書,3.0,學者小說,伊格頓唯一長篇小說（*Saints and Scholars*,推測,,2026-12-04 06:15:57.697746
+衣裳哲學,Thomas Carlyle,紙本書、1. classic,4.0,維多利亞經典,卡萊爾諷刺哲學名著（*Sartor Resartus*,確知,,2026-12-04 06:15:58.483099
+大師失格：如何在人品與作品之間劃出界線？,Erich Hatala Matthes,2. philosophy、紙本書,3.0,當代哲學普及,美學哲學家談作品與創作者道德（*Drawing the Line*,推測,,2026-12-04 06:15:59.280579
+如何「無所事事」：一種對注意力經濟的抵抗,Jenny Odell,2. philosophy、紙本書,4.0,當代思想暢銷,*How to Do Nothing*（2019），歐巴馬年度書單、紐約時報暢銷，談注意力經濟的代表作,確知,,2026-12-04 06:15:59.796569
+恰如其分的自尊,Christophe André ＆ François Lelord,紙本書、2. mind,3.0,心理普及,法國精神科醫師談自尊（*L'estime de soi*,推測,,2026-12-04 06:16:00.584523
+令人著迷的生與死：耶魯大學最受歡迎的哲學課,Shelly Kagan,2. philosophy、紙本書,4.0,名校公開課,耶魯公開課改編（*Death*,確知,,2026-12-04 06:16:01.099723
+湖濱散記（野人版）,Henry David Thoreau,紙本書、1. classic,5.0,美國文學正典,梭羅《湖濱散記》（*Walden*,確知,,2026-12-04 06:16:01.612997
+湖濱散記（時報版）,Henry David Thoreau,紙本書、1. classic,5.0,美國文學正典,梭羅《湖濱散記》（*Walden*,確知,,2026-12-04 06:16:02.133845
+哲學問題,Bertrand Russell,2. philosophy、紙本書,5.0,哲學正典,羅素經典哲學入門（*The Problems of Philosophy*,確知,,2026-12-04 06:16:02.919217
+存在的藝術,Erich Fromm,2. philosophy、紙本書,4.0,名家經典,佛洛姆遺作（*The Art of Being*,確知,,2026-12-04 06:16:03.433935
