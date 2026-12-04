@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Inter:wght@300&family=Noto+Sans+TC:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header>
@@ -51,6 +51,15 @@
 
     <button id="filter-reset">Reset</button>
     <button id="filter-refresh">Refresh</button>
+    <button id="settings-toggle" title="GitHub token">⚙︎</button>
+  </div>
+
+  <div id="settings" class="hidden">
+    <p>貼上 GitHub fine-grained token（只開這個 repo 的 Contents 讀寫）。只存在這台裝置的瀏覽器裡。</p>
+    <input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off">
+    <button id="token-save">儲存</button>
+    <button id="token-clear">清除</button>
+    <span id="token-state"></span>
   </div>
 
   <div id="count"></div>
@@ -70,12 +79,16 @@
       <p id="modal-reading"></p>
       <p id="modal-review"></p>
       <p id="modal-tags"></p>
-      <p id="modal-status"></p>
+      <p id="modal-status-row">
+        Status:
+        <select id="modal-status-select"></select>
+        <span id="modal-status-msg"></span>
+      </p>
       <p id="modal-pubdate"></p>
     </div>
   </div>
 </div>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

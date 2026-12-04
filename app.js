@@ -14,6 +14,72 @@ const sortDir = document.getElementById("sort-dir");
 const filterReset = document.getElementById("filter-reset");
 const filterRefresh = document.getElementById("filter-refresh");
 
+// ── 在手機上改閱讀狀態 ──────────────────────────────────────────
+// 改動寫進 repo 裡的 status_overrides.json（GitHub API），電腦端再用 sync_status.py 寫回 Calibre。
+const GH = { owner: "kyechen13", repo: "calibre-dashboard", path: "status_overrides.json", branch: "main" };
+const GH_URL = `https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}`;
+const STATUS_VALUES = ["reading", "TBR", "reread", "read", "skim", "DNF", "pending"];
+const TOKEN_KEY = "ghToken";
+let overrides = {};
+
+function ghHeaders() {
+  const h = { "Accept": "application/vnd.github+json" };
+  const t = localStorage.getItem(TOKEN_KEY);
+  if (t) h.Authorization = `Bearer ${t}`;
+  return h;
+}
+const b64encode = s => btoa(unescape(encodeURIComponent(s)));
+const b64decode = s => decodeURIComponent(escape(atob(s.replace(/\n/g, ""))));
+
+async function fetchOverrides() {
+  const r = await fetch(`${GH_URL}?ref=${GH.branch}&t=${Date.now()}`, { headers: ghHeaders(), cache: "no-store" });
+  if (r.status === 404) return { data: {}, sha: null };
+  if (!r.ok) throw new Error(`讀取狀態檔失敗（${r.status}）`);
+  const j = await r.json();
+  return { data: JSON.parse(b64decode(j.content) || "{}"), sha: j.sha };
+}
+
+async function loadOverrides() {
+  try {
+    overrides = (await fetchOverrides()).data;
+  } catch (e) {
+    console.warn(e);
+    overrides = {};
+  }
+}
+
+function applyOverrides() {
+  for (const b of allBooks) {
+    const o = overrides[b.id];
+    if (o) b.reading_status = o.status;
+  }
+}
+
+async function saveStatus(b, status) {
+  if (!localStorage.getItem(TOKEN_KEY)) throw new Error("請先按 ⚙︎ 設定 token");
+  // 先讀最新版再寫；別台裝置剛好同時寫入造成衝突時，重讀再試一次
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const cur = await fetchOverrides();
+    const data = cur.data;
+    data[b.id] = { status, title: b.title, at: new Date().toISOString() };
+    const body = {
+      message: `狀態：${b.title} → ${status || "（清除）"}`,
+      content: b64encode(JSON.stringify(data, null, 1) + "\n"),
+      branch: GH.branch,
+    };
+    if (cur.sha) body.sha = cur.sha;
+    const r = await fetch(GH_URL, {
+      method: "PUT",
+      headers: { ...ghHeaders(), "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    if (r.ok) { overrides = data; return; }
+    if (r.status === 401 || r.status === 403) throw new Error("token 無效或沒有寫入權限");
+    if (r.status !== 409 && r.status !== 422) throw new Error(`儲存失敗（${r.status}）`);
+  }
+  throw new Error("儲存衝突，請再試一次");
+}
+
 function stars(rating) {
   if (!rating) return "";
   const full = Math.round(rating);
@@ -171,7 +237,35 @@ grid.addEventListener("click", (e) => {
   if (book) openModal(book);
 });
 
+const statusSelect = document.getElementById("modal-status-select");
+const statusMsg = document.getElementById("modal-status-msg");
+let modalBook = null;
+
+statusSelect.innerHTML = ['<option value="">(未標記)</option>',
+  ...STATUS_VALUES.map(s => `<option value="${s}">${s}</option>`)].join("");
+
+statusSelect.addEventListener("change", async () => {
+  const b = modalBook;
+  if (!b) return;
+  const prev = b.reading_status || "";
+  const next = statusSelect.value;
+  statusSelect.disabled = true;
+  statusMsg.textContent = "儲存中…";
+  try {
+    await saveStatus(b, next);
+    b.reading_status = next;
+    statusMsg.textContent = "已儲存";
+    applyFilters();
+  } catch (e) {
+    statusSelect.value = prev;
+    statusMsg.textContent = e.message;
+  } finally {
+    statusSelect.disabled = false;
+  }
+});
+
 function openModal(b) {
+  modalBook = b;
   document.getElementById("modal-cover").src = b.cover || "";
   document.getElementById("modal-cover").style.display = b.cover ? "block" : "none";
   document.getElementById("modal-title").textContent = b.title;
@@ -182,7 +276,8 @@ function openModal(b) {
   document.getElementById("modal-reading").textContent = reading;
   document.getElementById("modal-review").textContent = b.key_review;
   document.getElementById("modal-tags").textContent = b.tags ? `Tags: ${b.tags}` : "";
-  document.getElementById("modal-status").textContent = b.reading_status ? `Status: ${b.reading_status}` : "";
+  statusSelect.value = b.reading_status || "";
+  statusMsg.textContent = "";
   document.getElementById("modal-pubdate").textContent = b.date_added ? `Added: ${b.date_added.slice(0, 10)}` : "";
   modalBackdrop.classList.remove("hidden");
 }
@@ -221,8 +316,10 @@ filterReset.addEventListener("click", () => {
 function loadLibrary() {
   return fetch(`library.json?t=${Date.now()}`, { cache: "no-store" })
     .then(r => r.json())
-    .then(data => {
+    .then(async data => {
       allBooks = data;
+      await loadOverrides();
+      applyOverrides();
       filterTag.innerHTML = '<option value="">Tag: All</option>';
       filterStatus.innerHTML = '<option value="">Status: All</option>';
       populateFilterOptions();
@@ -233,6 +330,29 @@ function loadLibrary() {
 filterRefresh.addEventListener("click", () => {
   filterRefresh.disabled = true;
   loadLibrary().finally(() => { filterRefresh.disabled = false; });
+});
+
+// ⚙︎ 設定 GitHub token（只存在這台裝置的瀏覽器）
+const settings = document.getElementById("settings");
+const tokenInput = document.getElementById("token-input");
+const tokenState = document.getElementById("token-state");
+function showTokenState() {
+  tokenState.textContent = localStorage.getItem(TOKEN_KEY) ? "已設定" : "未設定";
+}
+document.getElementById("settings-toggle").addEventListener("click", () => {
+  settings.classList.toggle("hidden");
+  showTokenState();
+});
+document.getElementById("token-save").addEventListener("click", () => {
+  const t = tokenInput.value.trim();
+  if (!t) return;
+  localStorage.setItem(TOKEN_KEY, t);
+  tokenInput.value = "";
+  showTokenState();
+});
+document.getElementById("token-clear").addEventListener("click", () => {
+  localStorage.removeItem(TOKEN_KEY);
+  showTokenState();
 });
 
 loadLibrary();

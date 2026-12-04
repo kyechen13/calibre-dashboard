@@ -65,6 +65,33 @@ header h1 {
   cursor: pointer;
 }
 
+#settings {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+#settings.hidden { display: none; }
+#settings p { margin: 0 0 6px; }
+
+#settings input,
+#settings button,
+#modal-status-select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #3a3d44;
+  background: #22252b;
+  color: #eee;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 16px; /* 16px 以上，iPhone 點輸入框才不會自動放大畫面 */
+}
+#settings input { width: 220px; max-width: 60vw; }
+
+#modal-status-msg {
+  margin-left: 6px;
+  font-size: 0.8rem;
+  color: #8a8;
+}
+
 
 #grid {
   display: grid;
