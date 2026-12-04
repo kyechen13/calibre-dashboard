@@ -7,6 +7,8 @@ const modalBackdrop = document.getElementById("modal-backdrop");
 
 const filterTag = document.getElementById("filter-tag");
 const filterStatus = document.getElementById("filter-status");
+const filterWeight = document.getElementById("filter-weight");
+const filterRole = document.getElementById("filter-role");
 const sortKey = document.getElementById("sort-key");
 const sortDir = document.getElementById("sort-dir");
 const filterReset = document.getElementById("filter-reset");
@@ -70,6 +72,8 @@ function matchesFilters(b) {
   }
 
   if (filterTag.value && !splitTags(b.tags).includes(filterTag.value)) return false;
+  if (filterWeight.value && b.weight !== filterWeight.value) return false;
+  if (filterRole.value && b.role !== filterRole.value) return false;
 
   if (filterStatus.value === "__blank__") {
     if (b.reading_status) return false;
@@ -174,6 +178,8 @@ function openModal(b) {
   document.getElementById("modal-authors").textContent = b.authors;
   document.getElementById("modal-rating").textContent = stars(b.quality_rating);
   document.getElementById("modal-label").textContent = b.rating_label;
+  const reading = [b.weight && `重量：${b.weight}`, b.role && `角色：${b.role}`].filter(Boolean).join("　");
+  document.getElementById("modal-reading").textContent = reading;
   document.getElementById("modal-review").textContent = b.key_review;
   document.getElementById("modal-tags").textContent = b.tags ? `Tags: ${b.tags}` : "";
   document.getElementById("modal-status").textContent = b.reading_status ? `Status: ${b.reading_status}` : "";
@@ -196,6 +202,8 @@ search.addEventListener("input", () => {
 });
 filterTag.addEventListener("change", applyFilters);
 filterStatus.addEventListener("change", applyFilters);
+filterWeight.addEventListener("change", applyFilters);
+filterRole.addEventListener("change", applyFilters);
 sortKey.addEventListener("change", applyFilters);
 sortDir.addEventListener("change", applyFilters);
 
@@ -203,6 +211,8 @@ filterReset.addEventListener("click", () => {
   search.value = "";
   filterTag.value = "";
   filterStatus.value = "";
+  filterWeight.value = "";
+  filterRole.value = "";
   sortKey.value = "date_added";
   sortDir.value = "desc";
   applyFilters();

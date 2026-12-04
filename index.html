@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Inter:wght@300&family=Noto+Sans+TC:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
@@ -21,6 +21,20 @@
 
     <select id="filter-status">
       <option value="">Status: All</option>
+    </select>
+
+    <select id="filter-weight">
+      <option value="">Weight: All</option>
+      <option value="輕">輕</option>
+      <option value="中">中</option>
+      <option value="重">重</option>
+    </select>
+
+    <select id="filter-role">
+      <option value="">Role: All</option>
+      <option value="主線">主線</option>
+      <option value="調劑">調劑</option>
+      <option value="查閱">查閱</option>
     </select>
 
     <select id="sort-key">
@@ -53,6 +67,7 @@
       <p id="modal-authors"></p>
       <p id="modal-rating"></p>
       <p id="modal-label"></p>
+      <p id="modal-reading"></p>
       <p id="modal-review"></p>
       <p id="modal-tags"></p>
       <p id="modal-status"></p>
@@ -61,6 +76,6 @@
   </div>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

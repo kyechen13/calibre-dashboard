@@ -20,7 +20,7 @@ DASHBOARD_DIR = Path(__file__).parent
 COVERS_DIR = DASHBOARD_DIR / "covers"
 JSON_PATH = DASHBOARD_DIR / "library.json"
 AI_CSV_PATH = DASHBOARD_DIR / "library_for_ai.csv"
-AI_CSV_FIELDS = ["title", "authors", "tags", "quality_rating", "rating_label", "key_review", "confidence", "reading_status", "date_added"]
+AI_CSV_FIELDS = ["title", "authors", "tags", "quality_rating", "rating_label", "key_review", "confidence", "weight", "role", "reading_status", "date_added"]
 THUMB_MAX_DIM = 240
 SRGB_PROFILE = "/System/Library/ColorSync/Profiles/sRGB Profile.icc"
 
@@ -46,6 +46,7 @@ SELECT
         JOIN custom_column_6 cc ON cc.id = l.value WHERE l.book = b.id) AS reading_status,
     (SELECT cc.value FROM books_custom_column_16_link l
         JOIN custom_column_16 cc ON cc.id = l.value WHERE l.book = b.id) AS confidence
+    {extra_columns}
 FROM books b
 ORDER BY b.id
 """
@@ -68,7 +69,17 @@ def main():
     COVERS_DIR.mkdir(exist_ok=True)
     conn = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
-    rows = conn.execute(QUERY).fetchall()
+    # 重量（#weight）、角色（#role）是後來新增的欄位，欄位編號依名稱查詢；欄位不存在時輸出空值
+    labels = {r["label"]: r["id"] for r in conn.execute("SELECT id, label FROM custom_columns")}
+    extra = []
+    for label in ("weight", "role"):
+        if label in labels:
+            n = labels[label]
+            extra.append(f""", (SELECT cc.value FROM books_custom_column_{n}_link l
+        JOIN custom_column_{n} cc ON cc.id = l.value WHERE l.book = b.id) AS {label}""")
+        else:
+            extra.append(f", NULL AS {label}")
+    rows = conn.execute(QUERY.format(extra_columns="\n    ".join(extra))).fetchall()
     conn.close()
 
     books = []
@@ -96,6 +107,8 @@ def main():
             "rating_label": row["rating_label"] or "",
             "key_review": row["key_review"] or "",
             "confidence": row["confidence"] or "",
+            "weight": row["weight"] or "",
+            "role": row["role"] or "",
             "reading_status": row["reading_status"] or "",
             "cover": cover_file,
         })
