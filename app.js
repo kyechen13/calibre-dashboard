@@ -7,18 +7,20 @@ const modalBackdrop = document.getElementById("modal-backdrop");
 
 const filterTag = document.getElementById("filter-tag");
 const filterStatus = document.getElementById("filter-status");
-const filterWeight = document.getElementById("filter-weight");
+const filterDevice = document.getElementById("filter-device");
 const filterRole = document.getElementById("filter-role");
 const sortKey = document.getElementById("sort-key");
 const sortDir = document.getElementById("sort-dir");
 const filterReset = document.getElementById("filter-reset");
 const filterRefresh = document.getElementById("filter-refresh");
 
-// ── 在手機上改閱讀狀態 ──────────────────────────────────────────
+// ── 在手機上改閱讀狀態與 device ─────────────────────────────────
 // 改動寫進 repo 裡的 status_overrides.json（GitHub API），電腦端再用 sync_status.py 寫回 Calibre。
+// 每本書一筆：{ status?, device?, title, at }，只有改過的欄位才會出現。
 const GH = { owner: "kyechen13", repo: "calibre-dashboard", path: "status_overrides.json", branch: "main" };
 const GH_URL = `https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}`;
 const STATUS_VALUES = ["reading", "TBR", "reread", "read", "skim", "DNF", "pending"];
+const DEVICE_VALUES = ["paper book", "Clara", "Supernote", "Readwise"];
 const TOKEN_KEY = "ghToken";
 // Calibre 裡存的是中文值，網頁上顯示英文
 const LABELS = { "輕": "Light", "中": "Medium", "重": "Heavy", "主線": "Core", "調劑": "Leisure", "查閱": "Reference" };
@@ -53,19 +55,23 @@ async function loadOverrides() {
 function applyOverrides() {
   for (const b of allBooks) {
     const o = overrides[b.id];
-    if (o) b.reading_status = o.status;
+    if (!o) continue;
+    if ("status" in o) b.reading_status = o.status;
+    if ("device" in o) b.device = o.device;
   }
 }
 
-async function saveStatus(b, status) {
+// field 是 "status" 或 "device"
+async function saveField(b, field, value) {
   if (!localStorage.getItem(TOKEN_KEY)) throw new Error("Set a token first (⚙︎)");
   // 先讀最新版再寫；別台裝置剛好同時寫入造成衝突時，重讀再試一次
   for (let attempt = 0; attempt < 2; attempt++) {
     const cur = await fetchOverrides();
     const data = cur.data;
-    data[b.id] = { status, title: b.title, at: new Date().toISOString() };
+    data[b.id] = { ...(data[b.id] || {}), [field]: value, title: b.title, at: new Date().toISOString() };
+    const shown = Array.isArray(value) ? (value.join(", ") || "(none)") : (value || "(unset)");
     const body = {
-      message: `Status: ${b.title} → ${status || "(unset)"}`,
+      message: `${field === "device" ? "Device" : "Status"}: ${b.title} → ${shown}`,
       content: b64encode(JSON.stringify(data, null, 1) + "\n"),
       branch: GH.branch,
     };
@@ -108,6 +114,19 @@ function populateFilterOptions() {
     filterTag.appendChild(opt);
   }
 
+  const devices = new Set(DEVICE_VALUES);
+  for (const b of allBooks) (b.device || []).forEach(d => devices.add(d));
+  for (const d of devices) {
+    const opt = document.createElement("option");
+    opt.value = d;
+    opt.textContent = d;
+    filterDevice.appendChild(opt);
+  }
+  const optNone = document.createElement("option");
+  optNone.value = "__blank__";
+  optNone.textContent = "(none)";
+  filterDevice.appendChild(optNone);
+
   const statuses = new Set();
   let hasBlank = false;
   for (const b of allBooks) {
@@ -140,7 +159,11 @@ function matchesFilters(b) {
   }
 
   if (filterTag.value && !splitTags(b.tags).includes(filterTag.value)) return false;
-  if (filterWeight.value && b.weight !== filterWeight.value) return false;
+  if (filterDevice.value === "__blank__") {
+    if ((b.device || []).length) return false;
+  } else if (filterDevice.value && !(b.device || []).includes(filterDevice.value)) {
+    return false;
+  }
   if (filterRole.value && b.role !== filterRole.value) return false;
 
   if (filterStatus.value === "__blank__") {
@@ -254,7 +277,7 @@ statusSelect.addEventListener("change", async () => {
   statusSelect.disabled = true;
   statusMsg.textContent = "Saving…";
   try {
-    await saveStatus(b, next);
+    await saveField(b, "status", next);
     b.reading_status = next;
     statusMsg.textContent = "Saved";
     applyFilters();
@@ -266,6 +289,37 @@ statusSelect.addEventListener("change", async () => {
   }
 });
 
+const deviceBoxes = document.getElementById("modal-device-boxes");
+const deviceMsg = document.getElementById("modal-device-msg");
+
+function renderDeviceBoxes(b) {
+  const all = [...new Set([...DEVICE_VALUES, ...(b.device || [])])];
+  deviceBoxes.innerHTML = all.map(d =>
+    `<label><input type="checkbox" value="${escapeHtml(d)}" ${(b.device || []).includes(d) ? "checked" : ""}>${escapeHtml(d)}</label>`
+  ).join("");
+}
+
+deviceBoxes.addEventListener("change", async () => {
+  const b = modalBook;
+  if (!b) return;
+  const prev = b.device || [];
+  const next = [...deviceBoxes.querySelectorAll("input:checked")].map(i => i.value);
+  deviceBoxes.querySelectorAll("input").forEach(i => { i.disabled = true; });
+  deviceMsg.textContent = "Saving…";
+  try {
+    await saveField(b, "device", next);
+    b.device = next;
+    deviceMsg.textContent = "Saved";
+    applyFilters();
+  } catch (e) {
+    b.device = prev;
+    renderDeviceBoxes(b);
+    deviceMsg.textContent = e.message;
+  } finally {
+    deviceBoxes.querySelectorAll("input").forEach(i => { i.disabled = false; });
+  }
+});
+
 function openModal(b) {
   modalBook = b;
   document.getElementById("modal-cover").src = b.cover || "";
@@ -274,12 +328,13 @@ function openModal(b) {
   document.getElementById("modal-authors").textContent = b.authors;
   document.getElementById("modal-rating").textContent = stars(b.quality_rating);
   document.getElementById("modal-label").textContent = b.rating_label;
-  const reading = [b.weight && `Weight: ${LABELS[b.weight] || b.weight}`, b.role && `Role: ${LABELS[b.role] || b.role}`].filter(Boolean).join("  ·  ");
-  document.getElementById("modal-reading").textContent = reading;
+  document.getElementById("modal-reading").textContent = b.role ? `Role: ${LABELS[b.role] || b.role}` : "";
   document.getElementById("modal-review").textContent = b.key_review;
   document.getElementById("modal-tags").textContent = b.tags ? `Tags: ${b.tags}` : "";
   statusSelect.value = b.reading_status || "";
   statusMsg.textContent = "";
+  renderDeviceBoxes(b);
+  deviceMsg.textContent = "";
   document.getElementById("modal-pubdate").textContent = b.date_added ? `Added: ${b.date_added.slice(0, 10)}` : "";
   modalBackdrop.classList.remove("hidden");
 }
@@ -299,7 +354,7 @@ search.addEventListener("input", () => {
 });
 filterTag.addEventListener("change", applyFilters);
 filterStatus.addEventListener("change", applyFilters);
-filterWeight.addEventListener("change", applyFilters);
+filterDevice.addEventListener("change", applyFilters);
 filterRole.addEventListener("change", applyFilters);
 sortKey.addEventListener("change", applyFilters);
 sortDir.addEventListener("change", applyFilters);
@@ -308,7 +363,7 @@ filterReset.addEventListener("click", () => {
   search.value = "";
   filterTag.value = "";
   filterStatus.value = "";
-  filterWeight.value = "";
+  filterDevice.value = "";
   filterRole.value = "";
   sortKey.value = "date_added";
   sortDir.value = "desc";
@@ -324,6 +379,7 @@ function loadLibrary() {
       applyOverrides();
       filterTag.innerHTML = '<option value="">Tag: All</option>';
       filterStatus.innerHTML = '<option value="">Status: All</option>';
+      filterDevice.innerHTML = '<option value="">Device: All</option>';
       populateFilterOptions();
       applyFilters();
     });

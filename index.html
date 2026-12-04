@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Inter:wght@300&family=Noto+Sans+TC:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header>
@@ -23,11 +23,8 @@
       <option value="">Status: All</option>
     </select>
 
-    <select id="filter-weight">
-      <option value="">Weight: All</option>
-      <option value="輕">Light</option>
-      <option value="中">Medium</option>
-      <option value="重">Heavy</option>
+    <select id="filter-device">
+      <option value="">Device: All</option>
     </select>
 
     <select id="filter-role">
@@ -82,13 +79,18 @@
       <p id="modal-status-row">
         Status:
         <select id="modal-status-select"></select>
-        <span id="modal-status-msg"></span>
+        <span id="modal-status-msg" class="save-msg"></span>
       </p>
+      <div id="modal-device-row">
+        Device:
+        <span id="modal-device-boxes"></span>
+        <span id="modal-device-msg" class="save-msg"></span>
+      </div>
       <p id="modal-pubdate"></p>
     </div>
   </div>
 </div>
 
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

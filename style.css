@@ -86,7 +86,20 @@ header h1 {
 }
 #settings input { width: 220px; max-width: 60vw; }
 
-#modal-status-msg {
+#modal-device-row {
+  margin: 8px 0;
+  font-size: 0.9rem;
+}
+#modal-device-boxes label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 12px;
+  white-space: nowrap;
+}
+#modal-device-boxes input { width: 18px; height: 18px; }
+
+#modal-status-msg, .save-msg {
   margin-left: 6px;
   font-size: 0.8rem;
   color: #8a8;

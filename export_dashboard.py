@@ -20,7 +20,7 @@ DASHBOARD_DIR = Path(__file__).parent
 COVERS_DIR = DASHBOARD_DIR / "covers"
 JSON_PATH = DASHBOARD_DIR / "library.json"
 AI_CSV_PATH = DASHBOARD_DIR / "library_for_ai.csv"
-AI_CSV_FIELDS = ["title", "authors", "tags", "quality_rating", "rating_label", "key_review", "confidence", "weight", "role", "reading_status", "date_added"]
+AI_CSV_FIELDS = ["title", "authors", "tags", "quality_rating", "rating_label", "key_review", "confidence", "weight", "role", "device", "reading_status", "date_added"]
 THUMB_MAX_DIM = 240
 SRGB_PROFILE = "/System/Library/ColorSync/Profiles/sRGB Profile.icc"
 
@@ -79,6 +79,13 @@ def main():
         JOIN custom_column_{n} cc ON cc.id = l.value WHERE l.book = b.id) AS {label}""")
         else:
             extra.append(f", NULL AS {label}")
+    # device（閱讀載體：Clara、Supernote、Readwise、paper book）是多值欄位，Calibre 欄位代號是 tags
+    if "tags" in labels:
+        n = labels["tags"]
+        extra.append(f""", (SELECT group_concat(cc.value, '|') FROM books_custom_column_{n}_link l
+        JOIN custom_column_{n} cc ON cc.id = l.value WHERE l.book = b.id) AS device""")
+    else:
+        extra.append(", NULL AS device")
     rows = conn.execute(QUERY.format(extra_columns="\n    ".join(extra))).fetchall()
     conn.close()
 
@@ -109,6 +116,7 @@ def main():
             "confidence": row["confidence"] or "",
             "weight": row["weight"] or "",
             "role": row["role"] or "",
+            "device": sorted((row["device"] or "").split("|")) if row["device"] else [],
             "reading_status": row["reading_status"] or "",
             "cover": cover_file,
         })
@@ -121,7 +129,7 @@ def main():
         writer = csv.DictWriter(f, fieldnames=AI_CSV_FIELDS)
         writer.writeheader()
         for book in books:
-            writer.writerow({k: book[k] for k in AI_CSV_FIELDS})
+            writer.writerow({k: ("、".join(book[k]) if isinstance(book[k], list) else book[k]) for k in AI_CSV_FIELDS})
     print(f"匯出精簡版（給 AI 讀取用）到 {AI_CSV_PATH}")
 
 

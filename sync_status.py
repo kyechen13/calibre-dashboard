@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-把在 dashboard（手機）上改的閱讀狀態寫回 Calibre。
+把在 dashboard（手機）上改的閱讀狀態與 device 寫回 Calibre。
 
-流程：git pull 取得最新的 status_overrides.json → 逐本寫入 Calibre 的 #status 欄位
+流程：git pull 取得最新的 status_overrides.json → 逐本寫入 Calibre 的 #status、#tags（device）欄位
 → 清空 status_overrides.json → 重新匯出 dashboard → commit + push。
 
 Calibre 必須先關閉（calibredb 在 GUI 開著時無法寫入）。
@@ -43,18 +43,22 @@ def main():
     db = sqlite3.connect(f"file:{LIBRARY_PATH}/metadata.db?mode=ro", uri=True)
     plan, skipped = [], []
     for bid, o in sorted(data.items(), key=lambda kv: kv[1].get("at", "")):
-        status = o.get("status", "")
         row = db.execute("SELECT title FROM books WHERE id = ?", (int(bid),)).fetchone()
         if not row:
             skipped.append(f"id {bid}《{o.get('title')}》：書庫裡找不到（可能已刪除）")
-        elif status not in STATUS_VALUES:
-            skipped.append(f"id {bid}《{row[0]}》：不認得的狀態「{status}」")
-        else:
-            plan.append((bid, row[0], status))
+            continue
+        if "status" in o:
+            if o["status"] in STATUS_VALUES:
+                plan.append((bid, row[0], "status", o["status"]))
+            else:
+                skipped.append(f"id {bid}《{row[0]}》：不認得的狀態「{o['status']}」")
+        if "device" in o:
+            plan.append((bid, row[0], "tags", ",".join(o["device"])))
     db.close()
 
-    for bid, title, status in plan:
-        print(f"  {title} → {status or '（清除）'}")
+    for bid, title, field, value in plan:
+        label = "device" if field == "tags" else "狀態"
+        print(f"  {title}：{label} → {value or '（清除）'}")
     for s in skipped:
         print("  略過：" + s)
     if a.dry_run:
@@ -64,8 +68,8 @@ def main():
         sys.exit("錯誤：Calibre 正在執行，請先關閉 Calibre 再同步。")
 
     failed = []
-    for bid, title, status in plan:
-        r = subprocess.run([CALIBREDB, "--library-path", LIBRARY_PATH, "set_custom", "status", bid, status],
+    for bid, title, field, value in plan:
+        r = subprocess.run([CALIBREDB, "--library-path", LIBRARY_PATH, "set_custom", field, bid, value],
                            capture_output=True, text=True)
         if r.returncode != 0:
             failed.append((bid, title, r.stderr.strip()[-200:]))
@@ -75,16 +79,17 @@ def main():
         for f in failed:
             print("  ", f)
     keep = {bid: data[bid] for bid, _, _ in failed}
+    done = len({p[0] for p in plan}) - len(keep)
     OVERRIDES.write_text(json.dumps(keep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     subprocess.run([sys.executable, str(DASHBOARD_DIR / "export_dashboard.py")], check=True)
     git("add", "-A")
-    r = git("commit", "-q", "-m", f"同步手機改的閱讀狀態（{len(plan) - len(failed)} 本）")
+    r = git("commit", "-q", "-m", f"同步手機上的改動（{done} 本）")
     if r.returncode == 0:
         r = git("push", "-q")
         if r.returncode != 0:
             sys.exit("git push 失敗：\n" + r.stderr)
-    print(f"已寫回 Calibre {len(plan) - len(failed)} 本，dashboard 已更新並推送。")
+    print(f"已寫回 Calibre {done} 本，dashboard 已更新並推送。")
 
 
 if __name__ == "__main__":
