@@ -19411,23 +19411,6 @@
   "cover": "covers/1623.jpg"
  },
  {
-  "id": 1624,
-  "title": "布登勃魯克家族",
-  "authors": "Thomas Mann",
-  "tags": "#台版、1. classic",
-  "pubdate": "0101-01-01",
-  "date_added": "2026-05-02 08:00:41.568326",
-  "quality_rating": 5.0,
-  "rating_label": "文學正典",
-  "key_review": "1929 諾貝爾文學獎主要授獎作品，Faulkner 譽為 20 世紀最偉大小說",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1624.jpg"
- },
- {
   "id": 1625,
   "title": "西洋哲學史",
   "authors": "Bertrand Russell",
