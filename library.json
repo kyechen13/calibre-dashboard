@@ -1437,7 +1437,9 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "read",
   "cover": "covers/151.jpg"
  },
@@ -8782,23 +8784,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/847.jpg"
- },
- {
-  "id": 848,
-  "title": "英倫魔法師",
-  "authors": "Susanna Clarke",
-  "tags": "#中譯、1. fiction",
-  "pubdate": "2021-05-14",
-  "date_added": "2025-05-13 05:13:15.587778",
-  "quality_rating": 4.0,
-  "rating_label": "領域重要作品",
-  "key_review": "雨果獎得主，奇幻文學里程碑。原書名：Jonathan Strange & Mr Norrell",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/848.jpg"
  },
  {
   "id": 852,
@@ -24802,5 +24787,100 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/1988.jpg"
+ },
+ {
+  "id": 1989,
+  "title": "美麗的世界，你在哪裡",
+  "authors": "Sally Rooney",
+  "tags": "#台版、1. fiction",
+  "pubdate": "0101-01-01",
+  "date_added": "0101-01-01 00:00:00",
+  "quality_rating": 3.0,
+  "rating_label": "暢銷好評",
+  "key_review": "原名 Beautiful World，Where Are You（2021），Rooney 第三部長篇，書信體與第三人稱交錯，評價兩極。時報限量黃色書口紀念版",
+  "confidence": "推測",
+  "weight": "輕",
+  "role": "調劑",
+  "device": [
+   "paper book"
+  ],
+  "reading_status": "",
+  "cover": null
+ },
+ {
+  "id": 1990,
+  "title": "英倫魔法師",
+  "authors": "Susanna Clarke",
+  "tags": "#台版、1. fiction",
+  "pubdate": "0101-01-01",
+  "date_added": "0101-01-01 00:00:00",
+  "quality_rating": 4.0,
+  "rating_label": "領域重要作品",
+  "key_review": "雨果獎得主，奇幻文學里程碑。原書名：Jonathan Strange & Mr Norrell。台版紀念新版，上下卷不分售",
+  "confidence": "推測",
+  "weight": "中",
+  "role": "調劑",
+  "device": [
+   "paper book"
+  ],
+  "reading_status": "",
+  "cover": null
+ },
+ {
+  "id": 1991,
+  "title": "英文字彙解密：語言、事件與個人特質 字源及衍生字完全記憶法",
+  "authors": "Norman Lewis",
+  "tags": "#台版、3. language",
+  "pubdate": "0101-01-01",
+  "date_added": "0101-01-01 00:00:00",
+  "quality_rating": 4.0,
+  "rating_label": "字彙學習經典",
+  "key_review": "原名 Word Power Made Easy，以字根拆解、依概念分組的長銷字彙書，需照順序做練習。中文版分兩冊，此為其一",
+  "confidence": "推測",
+  "weight": "中",
+  "role": "查閱",
+  "device": [
+   "paper book"
+  ],
+  "reading_status": "",
+  "cover": null
+ },
+ {
+  "id": 1992,
+  "title": "英文字彙解密：人格、職業、科學與行為 字源及衍生字完全記憶法",
+  "authors": "Norman Lewis",
+  "tags": "#台版、3. language",
+  "pubdate": "0101-01-01",
+  "date_added": "0101-01-01 00:00:00",
+  "quality_rating": 4.0,
+  "rating_label": "字彙學習經典",
+  "key_review": "原名 Word Power Made Easy，以字根拆解、依概念分組的長銷字彙書，需照順序做練習。中文版分兩冊，此為其一",
+  "confidence": "推測",
+  "weight": "中",
+  "role": "查閱",
+  "device": [
+   "paper book"
+  ],
+  "reading_status": "",
+  "cover": null
+ },
+ {
+  "id": 1993,
+  "title": "與死者協商：瑪格麗特．愛特伍談作家與寫作",
+  "authors": "Margaret Atwood",
+  "tags": "#台版、2. writing",
+  "pubdate": "0101-01-01",
+  "date_added": "0101-01-01 00:00:00",
+  "quality_rating": 4.0,
+  "rating_label": "作家談寫作經典",
+  "key_review": "原名 Negotiating with the Dead（2002），2000 年劍橋大學燕卜蓀講座講稿，漫遊者文化出版",
+  "confidence": "推測",
+  "weight": "中",
+  "role": "調劑",
+  "device": [
+   "paper book"
+  ],
+  "reading_status": "",
+  "cover": null
  }
 ]
