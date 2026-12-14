@@ -21291,7 +21291,7 @@
   "device": [
    "Clara"
   ],
-  "reading_status": "reading",
+  "reading_status": "pending",
   "cover": "covers/1797.jpg"
  },
  {
@@ -21667,7 +21667,7 @@
   "id": 1821,
   "title": "Critical Thinking Skills: Developing Effective Analysis and Argument",
   "authors": "Stella Cottrell",
-  "tags": "2. methodology、#原文書、#PDF",
+  "tags": "#台版、2. methodology、#原文書、#PDF",
   "pubdate": "0101-01-01",
   "date_added": "2026-10-14 01:29:56.557192",
   "quality_rating": 4.0,
@@ -22354,23 +22354,6 @@
   "cover": "covers/1872.jpg"
  },
  {
-  "id": 1873,
-  "title": "莎士比亞十四行詩（雅登版第三系列）",
-  "authors": "William Shakespeare",
-  "tags": "1. classic、#原文書、#PDF",
-  "pubdate": "2009-10-08",
-  "date_added": "2026-11-10 10:56:12.354638",
-  "quality_rating": 5.0,
-  "rating_label": "英語詩歌正典",
-  "key_review": "原名 Shakespeare's Sonnets（Arden Third Series，Katherine Duncan-Jones 編），學界權威注本",
-  "confidence": "確知",
-  "weight": "重",
-  "role": "主線",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1873.jpg"
- },
- {
   "id": 1874,
   "title": "They say, I say",
   "authors": "Gerald Graff & Cathy Birkenstein",
@@ -22570,7 +22553,9 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "查閱",
-  "device": [],
+  "device": [
+   "Readwise"
+  ],
   "reading_status": "reading",
   "cover": "covers/1887.jpg"
  },
@@ -22707,7 +22692,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1895.jpg"
  },
  {
