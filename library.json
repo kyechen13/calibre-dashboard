@@ -726,23 +726,6 @@
   "cover": "covers/74.jpg"
  },
  {
-  "id": 75,
-  "title": "障礙就是道路",
-  "authors": "Ryan Holiday",
-  "tags": "#台版、4. self-dev",
-  "pubdate": "2016-04-07",
-  "date_added": "2023-03-18 14:57:19.492479",
-  "quality_rating": 3.0,
-  "rating_label": "流行暢銷",
-  "key_review": "原名 The Obstacle is the Way，斯多葛流行化代表，矽谷/運動員圈流行",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/75.jpg"
- },
- {
   "id": 76,
   "title": "倫敦最後一家書店",
   "authors": "Madeline Martin",
@@ -896,23 +879,6 @@
   "device": [],
   "reading_status": "DNF",
   "cover": "covers/88.jpg"
- },
- {
-  "id": 89,
-  "title": "超越邏輯的情緒說服：不靠事實、不必精準，照樣讓人點頭如搗蒜！",
-  "authors": "Scott Adams",
-  "tags": "#台版、3. communication",
-  "pubdate": "2018-05-08",
-  "date_added": "2023-03-30 13:14:06.039101",
-  "quality_rating": 3.0,
-  "rating_label": "爭議兩極",
-  "key_review": "原名 Win Bigly，說服術包裝的政治時評，評價兩極",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/89.jpg"
  },
  {
   "id": 90,
@@ -2727,40 +2693,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/254.jpg"
- },
- {
-  "id": 255,
-  "title": "思維進化",
-  "authors": "楊大輝",
-  "tags": "#台版、2. methodology",
-  "pubdate": "0101-01-01",
-  "date_added": "2024-05-24 12:58:22.369232",
-  "quality_rating": 3.0,
-  "rating_label": "流行實用",
-  "key_review": "4THINK 部落格系統整理，好評衍生綜述",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/255.jpg"
- },
- {
-  "id": 256,
-  "title": "深度學習的技術：2週掌握高效學習，立即應用",
-  "authors": "楊大輝",
-  "tags": "#台版、2. methodology",
-  "pubdate": "2019-08-25",
-  "date_added": "2024-05-24 12:58:22.484717",
-  "quality_rating": 3.0,
-  "rating_label": "流行實用",
-  "key_review": "學習方法綜合整理，華文圈好評，非原創研究",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/256.jpg"
  },
  {
   "id": 257,
@@ -5595,23 +5527,6 @@
   "cover": "covers/470.jpg"
  },
  {
-  "id": 471,
-  "title": "深度思考的技術",
-  "authors": "楊大輝",
-  "tags": "#台版、2. methodology",
-  "pubdate": "0101-01-01",
-  "date_added": "2024-07-06 06:16:20.742061",
-  "quality_rating": 3.0,
-  "rating_label": "流行實用",
-  "key_review": "學習方法好評綜述，非原創研究",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/471.jpg"
- },
- {
   "id": 472,
   "title": "卡繆反抗三部曲套書：《瘟疫》＋《反抗者》＋《正義者》",
   "authors": "Albert Camus",
@@ -6362,23 +6277,6 @@
   "cover": "covers/591.jpg"
  },
  {
-  "id": 592,
-  "title": "The Definitive Book of BODY LANGUAGE",
-  "authors": "Barbara Pease & Allan Pease",
-  "tags": "3. communication、#LLMs 翻譯",
-  "pubdate": "2008-11-11",
-  "date_added": "2024-09-16 09:00:21.341192",
-  "quality_rating": 2.0,
-  "rating_label": "品質存疑",
-  "key_review": "肢體語言暢銷書，科學根據薄弱，普及廣但不可靠",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "DNF",
-  "cover": "covers/592.jpg"
- },
- {
   "id": 595,
   "title": "The Science of Can and Can't",
   "authors": "Chiara Marletto",
@@ -6413,23 +6311,6 @@
   "cover": "covers/597.jpg"
  },
  {
-  "id": 598,
-  "title": "寫一手好字：硬筆書法輕鬆自學指南",
-  "authors": "知乎周刊",
-  "tags": "#中譯、3. aesthetic/design",
-  "pubdate": "2016-08-30",
-  "date_added": "2024-10-04 05:18:31.042177",
-  "quality_rating": 2.0,
-  "rating_label": "拼湊合輯",
-  "key_review": "知乎內容集結，內容農場性質",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "DNF",
-  "cover": "covers/598.jpg"
- },
- {
   "id": 599,
   "title": "末日松茸：資本主義廢墟世界中的生活可能",
   "authors": "Anna Lowenhaupt Tsing",
@@ -6462,23 +6343,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/600.jpg"
- },
- {
-  "id": 601,
-  "title": "這兒可沒人讀托爾斯泰",
-  "authors": "Mark Hodkinson",
-  "tags": "#中譯、1. BoB",
-  "pubdate": "2024-02-29",
-  "date_added": "2024-10-08 04:50:54.254362",
-  "quality_rating": 2.0,
-  "rating_label": "小眾紀實",
-  "key_review": "英國作家獨立書店紀實，學術圈知名度有限",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "DNF",
-  "cover": "covers/601.jpg"
  },
  {
   "id": 602,
@@ -7573,23 +7437,6 @@
   "cover": "covers/687.jpg"
  },
  {
-  "id": 688,
-  "title": "哈利波特與理性之道",
-  "authors": "Eliezer Yudkowsky",
-  "tags": "#中譯、1. fiction",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-02-03 05:21:43.246103",
-  "quality_rating": 2.0,
-  "rating_label": "小眾特定用途",
-  "key_review": "同人小說，理性主義圈內知名但非正式出版文學。原書名：HPMOR",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "DNF",
-  "cover": "covers/688.jpg"
- },
- {
   "id": 689,
   "title": "寫作課：一隻鳥接著一隻鳥寫就對了！",
   "authors": "Anne Lamott",
@@ -8633,23 +8480,6 @@
   "cover": "covers/831.jpg"
  },
  {
-  "id": 833,
-  "title": "一個週末！打造千萬事業：七次創業都成功，創造財富破億！超簡單公式教會你找到需求 × 設計方案 × 持續成長，將收益最大化",
-  "authors": "Noah Kagan & Tahl Raz",
-  "tags": "#台版、4. self-dev",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-04-10 04:13:53.474641",
-  "quality_rating": 3.0,
-  "rating_label": "創業實用",
-  "key_review": "原名 Million Dollar Weekend，AppSumo 創辦人的實戰方法",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/833.jpg"
- },
- {
   "id": 835,
   "title": "The Sovereign Individual - 主權個人（中文重排版）",
   "authors": "James Dale Davidson & William Rees-Mogg",
@@ -8750,23 +8580,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/845.jpg"
- },
- {
-  "id": 846,
-  "title": "領導者的意識進化",
-  "authors": "Jennifer Garvey Berger",
-  "tags": "#台版、4. self-dev、#PDF",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-05-13 05:13:15.513345",
-  "quality_rating": 3.0,
-  "rating_label": "領導力發展",
-  "key_review": "原名 Changing on the Job，成人發展理論應用，教練圈好評",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/846.jpg"
  },
  {
   "id": 847,
@@ -9264,23 +9077,6 @@
   "cover": "covers/932.jpg"
  },
  {
-  "id": 933,
-  "title": "1分鐘超強筆記術",
-  "authors": "石井貴士",
-  "tags": "#中譯、2. methodology、#PDF",
-  "pubdate": "2023-12-10",
-  "date_added": "2025-05-30 11:47:31.456367",
-  "quality_rating": 2.0,
-  "rating_label": "噱頭速成",
-  "key_review": "1分鐘系列速成書，內容單薄",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "read",
-  "cover": "covers/933.jpg"
- },
- {
   "id": 934,
   "title": "飢渴的想象：約翰遜散文作品選",
   "authors": "Samuel Johnson",
@@ -9347,23 +9143,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/937.jpg"
- },
- {
-  "id": 938,
-  "title": "1分鐘超強記憶法",
-  "authors": "石井貴士",
-  "tags": "#台版、2. methodology",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-06-03 03:06:53.908249",
-  "quality_rating": 2.0,
-  "rating_label": "噱頭速成",
-  "key_review": "1分鐘系列速成書，內容單薄",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "read",
-  "cover": "covers/938.jpg"
  },
  {
   "id": 939,
@@ -9653,23 +9432,6 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/969.jpg"
- },
- {
-  "id": 970,
-  "title": "牧羊少年奇幻之旅 繪圖本",
-  "authors": "Paulo Coelho",
-  "tags": "#台版、1. fiction",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-06-18 04:30:23.345386",
-  "quality_rating": 3.0,
-  "rating_label": "暢銷好評",
-  "key_review": "全球超級暢銷書，但文學評價與學術地位不高。原書名：The Alchemist",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/970.jpg"
  },
  {
   "id": 971,
@@ -14733,40 +14495,6 @@
   "cover": "covers/1268.jpg"
  },
  {
-  "id": 1269,
-  "title": "數據、真相與人生：前Google資料科學家用大數據，找出致富、職涯與婚姻的人生解答",
-  "authors": "Seth Stephens-Davidowitz",
-  "tags": "#台版、2. sociology/science",
-  "pubdate": "2022-08-09",
-  "date_added": "2025-07-14 07:22:54.539886",
-  "quality_rating": 3.0,
-  "rating_label": "流行暢銷",
-  "key_review": "前 Google 資料科學家，《數據、謊言與真相》作者，有趣但缺乏學術深度",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1269.jpg"
- },
- {
-  "id": 1270,
-  "title": "成功者的互利方程式：解開成事在「人」的祕密，投資好的人，贏得你的財富、時間、人際、願景四大自由",
-  "authors": "Dan Sullivan",
-  "tags": "#台版、4. self-dev",
-  "pubdate": "2023-02-13",
-  "date_added": "2025-07-14 07:22:54.563989",
-  "quality_rating": 3.0,
-  "rating_label": "商業教練作品",
-  "key_review": "原名 Who Not How，Strategic Coach 創辦人，實用但非學術經典",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1270.jpg"
- },
- {
   "id": 1272,
   "title": "大師與瑪格麗特",
   "authors": "Mikhail A. Bulgakov",
@@ -15602,23 +15330,6 @@
   "cover": "covers/1335.jpg"
  },
  {
-  "id": 1336,
-  "title": "一年投資 5 分鐘",
-  "authors": "陳逸朴（小資YP）",
-  "tags": "#台版、3. money",
-  "pubdate": "0101-01-01",
-  "date_added": "2025-09-16 04:21:41.603349",
-  "quality_rating": 3.0,
-  "rating_label": "台灣理財普及",
-  "key_review": "小資YP指數化投資入門，實用好評",
-  "confidence": "推測",
-  "weight": "輕",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1336.jpg"
- },
- {
   "id": 1337,
   "title": "林中秘族",
   "authors": "柳原漢雅 (Hanya Yanaghara)",
@@ -16010,23 +15721,6 @@
   ],
   "reading_status": "",
   "cover": "covers/1362.jpg"
- },
- {
-  "id": 1364,
-  "title": "扭曲",
-  "authors": "Steve Cavanagh",
-  "tags": "#台版、1. fiction",
-  "pubdate": "2024-12-17",
-  "date_added": "2025-10-15 10:23:38.158689",
-  "quality_rating": 2.0,
-  "rating_label": "小眾特定用途",
-  "key_review": "法律驚悚類型小說，有讀者但無重要獎項。原書名：Twisted",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "DNF",
-  "cover": "covers/1364.jpg"
  },
  {
   "id": 1365,
@@ -22726,23 +22420,6 @@
   "device": [],
   "reading_status": "read",
   "cover": "covers/1876.jpg"
- },
- {
-  "id": 1877,
-  "title": "正是時候讀康德：寫給擁有愈多就愈不安的人，跟著康德活出平靜規律的人生",
-  "authors": "姜芝誾",
-  "tags": "#台版、2. philosophy",
-  "pubdate": "2026-07-28",
-  "date_added": "2026-11-17 06:55:41.900966",
-  "quality_rating": 2.0,
-  "rating_label": "大眾哲學入門",
-  "key_review": "韓國作者以康德思想談心靈成長與生活態度的通俗讀物，無英語世界獎項或學術評價，適合入門閒讀",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/1877.jpg"
  },
  {
   "id": 1878,
