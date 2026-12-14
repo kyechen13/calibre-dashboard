@@ -147,6 +147,10 @@ function populateFilterOptions() {
   }
 }
 
+// 預設檢視「To read」：排除已讀完、放棄、略讀的書（reading、reread、pending、空白都保留）
+const DONE_STATUSES = ["read", "DNF", "skim"];
+const DEFAULT_STATUS = "__toread__";
+
 function matchesFilters(b) {
   const q = search.value.trim().toLowerCase();
   if (q) {
@@ -166,7 +170,9 @@ function matchesFilters(b) {
   }
   if (filterRole.value && b.role !== filterRole.value) return false;
 
-  if (filterStatus.value === "__blank__") {
+  if (filterStatus.value === "__toread__") {
+    if (DONE_STATUSES.includes(b.reading_status)) return false;
+  } else if (filterStatus.value === "__blank__") {
     if (b.reading_status) return false;
   } else if (filterStatus.value && b.reading_status !== filterStatus.value) {
     return false;
@@ -362,13 +368,15 @@ sortDir.addEventListener("change", applyFilters);
 filterReset.addEventListener("click", () => {
   search.value = "";
   filterTag.value = "";
-  filterStatus.value = "";
+  filterStatus.value = DEFAULT_STATUS;
   filterDevice.value = "";
   filterRole.value = "";
   sortKey.value = "date_added";
   sortDir.value = "desc";
   applyFilters();
 });
+
+let loaded = false;
 
 function loadLibrary() {
   return fetch(`library.json?t=${Date.now()}`, { cache: "no-store" })
@@ -377,10 +385,17 @@ function loadLibrary() {
       allBooks = data;
       await loadOverrides();
       applyOverrides();
+      // 重新整理時保留目前選的篩選條件；第一次載入時 Status 用預設的 To read
+      const prev = { tag: filterTag.value, status: filterStatus.value || (loaded ? "" : DEFAULT_STATUS), device: filterDevice.value };
       filterTag.innerHTML = '<option value="">Tag: All</option>';
-      filterStatus.innerHTML = '<option value="">Status: All</option>';
+      filterStatus.innerHTML = '<option value="__toread__">Status: To read</option><option value="">Status: All</option>';
       filterDevice.innerHTML = '<option value="">Device: All</option>';
       populateFilterOptions();
+      for (const [el, v] of [[filterTag, prev.tag], [filterStatus, prev.status], [filterDevice, prev.device]]) {
+        el.value = v;
+        if (el.value !== v) el.value = el === filterStatus ? DEFAULT_STATUS : "";
+      }
+      loaded = true;
       applyFilters();
     });
 }
