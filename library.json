@@ -673,23 +673,6 @@
   "cover": "covers/65.jpg"
  },
  {
-  "id": 66,
-  "title": "社會心理學",
-  "authors": "David Myers",
-  "tags": "#中譯、2. sociology/science",
-  "pubdate": "2011-08-27",
-  "date_added": "2022-11-22 07:37:32.948154",
-  "quality_rating": 4.0,
-  "rating_label": "教科書標準",
-  "key_review": "Hope College 教授，Gordon Allport 獎得主，美國社會心理學標準教科書",
-  "confidence": "推測",
-  "weight": "中",
-  "role": "調劑",
-  "device": [],
-  "reading_status": "",
-  "cover": "covers/66.jpg"
- },
- {
   "id": 68,
   "title": "令人神往的靜坐開悟",
   "authors": "Robert Wright",
@@ -18559,7 +18542,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1581.jpg"
  },
  {
@@ -21623,9 +21606,7 @@
   "confidence": "確知",
   "weight": "中",
   "role": "調劑",
-  "device": [
-   "Clara"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1818.jpg"
  },
@@ -22190,9 +22171,7 @@
   "confidence": "確知",
   "weight": "中",
   "role": "調劑",
-  "device": [
-   "Clara"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1862.jpg"
  },
@@ -22895,7 +22874,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1906.jpg"
  },
  {
@@ -23066,7 +23045,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1915.jpg"
  },
  {
@@ -23142,7 +23121,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "reading",
   "cover": "covers/1919.jpg"
  },
  {
@@ -24505,7 +24484,7 @@
    "paper book"
   ],
   "reading_status": "",
-  "cover": null
+  "cover": "covers/1991.jpg"
  },
  {
   "id": 1992,
@@ -24524,7 +24503,7 @@
    "paper book"
   ],
   "reading_status": "",
-  "cover": null
+  "cover": "covers/1992.jpg"
  },
  {
   "id": 1993,
@@ -24544,5 +24523,90 @@
   ],
   "reading_status": "",
   "cover": null
+ },
+ {
+  "id": 1994,
+  "title": "Word Power Made Easy",
+  "authors": "Norman Lewis",
+  "tags": "",
+  "pubdate": "2014-03-18",
+  "date_added": "2026-12-17 05:11:40.680191",
+  "quality_rating": 4.0,
+  "rating_label": "字彙學習經典",
+  "key_review": "1949 年初版、1978 年增訂，以字根拆解的長銷字彙書。英文原版，與中譯《英文字彙解密》兩冊內容重複收錄",
+  "confidence": "推測",
+  "weight": "中",
+  "role": "查閱",
+  "device": [],
+  "reading_status": "",
+  "cover": "covers/1994.jpg"
+ },
+ {
+  "id": 1995,
+  "title": "像蘇格拉底一樣思考：古代哲學如何成為現代世界的生活方式",
+  "authors": "Donald J. Robertson",
+  "tags": "",
+  "pubdate": "2026-09-14",
+  "date_added": "2026-12-17 05:11:40.962834",
+  "quality_rating": 3.0,
+  "rating_label": "好評但非經典",
+  "key_review": "原名 How to Think Like Socrates（2024），融合蘇格拉底生平與認知行為治療的大眾哲學書，評價不一",
+  "confidence": "推測",
+  "weight": "輕",
+  "role": "調劑",
+  "device": [],
+  "reading_status": "",
+  "cover": "covers/1995.jpg"
+ },
+ {
+  "id": 1996,
+  "title": "命運交織的城堡",
+  "authors": "Italo Calvino",
+  "tags": "",
+  "pubdate": "0101-01-01",
+  "date_added": "2026-12-17 05:11:42.026350",
+  "quality_rating": 4.0,
+  "rating_label": "名家後設小說",
+  "key_review": "原名 Il castello dei destini incrociati（1973），以塔羅牌組合敘事的實驗小說，卡爾維諾後期代表作之一",
+  "confidence": "確知",
+  "weight": "中",
+  "role": "調劑",
+  "device": [],
+  "reading_status": "",
+  "cover": "covers/1996.jpg"
+ },
+ {
+  "id": 1997,
+  "title": "完美殘骸",
+  "authors": "Helen Fields",
+  "tags": "",
+  "pubdate": "0101-01-01",
+  "date_added": "2026-12-17 05:11:42.147511",
+  "quality_rating": 3.0,
+  "rating_label": "流行犯罪小說",
+  "key_review": "原名 Perfect Remains（2017），盧克警探系列首部曲，曾獲麥基爾文尼獎提名，類型讀者好評",
+  "confidence": "推測",
+  "weight": "輕",
+  "role": "調劑",
+  "device": [],
+  "reading_status": "",
+  "cover": "covers/1997.jpg"
+ },
+ {
+  "id": 1998,
+  "title": "階級課：受到托瑪．皮凱提《平等的反思》啟發，探討階級、平等與財富分配的思辨漫畫",
+  "authors": "Julie Scheibling & Quentin Vijoux",
+  "tags": "",
+  "pubdate": "0101-01-01",
+  "date_added": "2026-12-17 05:12:01.146706",
+  "quality_rating": 3.0,
+  "rating_label": "青少年思辨漫畫",
+  "key_review": "原名 Jeux de classes（2025），取材自皮凱提《平等的反思》的青少年漫畫，屬衍生作品，查無重要書評",
+  "confidence": "推測",
+  "weight": "輕",
+  "role": "調劑",
+  "device": [],
+  "reading_status": "",
+  "cover": "covers/1998.jpg"
  }
 ]
