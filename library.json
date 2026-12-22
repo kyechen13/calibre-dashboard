@@ -2638,9 +2638,9 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "Supernote"
+   "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "reading",
   "cover": "covers/252.jpg"
  },
  {
@@ -6478,8 +6478,10 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [],
-  "reading_status": "",
+  "device": [
+   "Readwise"
+  ],
+  "reading_status": "reading",
   "cover": "covers/612.jpg"
  },
  {
@@ -6615,7 +6617,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [],
-  "reading_status": "reread",
+  "reading_status": "read",
   "cover": "covers/623.jpg"
  },
  {
@@ -14763,7 +14765,7 @@
   "weight": "重",
   "role": "主線",
   "device": [],
-  "reading_status": "reading",
+  "reading_status": "pending",
   "cover": "covers/1292.jpg"
  },
  {
@@ -19906,7 +19908,7 @@
   "weight": "重",
   "role": "主線",
   "device": [],
-  "reading_status": "reading",
+  "reading_status": "pending",
   "cover": "covers/1692.jpg"
  },
  {
@@ -19993,7 +19995,7 @@
   "device": [
    "Readwise"
   ],
-  "reading_status": "reading",
+  "reading_status": "pending",
   "cover": "covers/1704.jpg"
  },
  {
@@ -21658,7 +21660,7 @@
   "weight": "重",
   "role": "主線",
   "device": [],
-  "reading_status": "reading",
+  "reading_status": "pending",
   "cover": "covers/1821.jpg"
  },
  {
@@ -21861,8 +21863,10 @@
   "confidence": "確知",
   "weight": "中",
   "role": "主線",
-  "device": [],
-  "reading_status": "",
+  "device": [
+   "Readwise"
+  ],
+  "reading_status": "reading",
   "cover": "covers/1839.jpg"
  },
  {
@@ -22345,7 +22349,9 @@
   "confidence": "確知",
   "weight": "中",
   "role": "主線",
-  "device": [],
+  "device": [
+   "paper book"
+  ],
   "reading_status": "reading",
   "cover": "covers/1874.jpg"
  },
@@ -22620,7 +22626,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [],
-  "reading_status": "",
+  "reading_status": "reading",
   "cover": "covers/1892.jpg"
  },
  {
@@ -24608,5 +24614,24 @@
   "device": [],
   "reading_status": "",
   "cover": "covers/1998.jpg"
+ },
+ {
+  "id": 1999,
+  "title": "在加薩，一個守著書店的人",
+  "authors": "Rachid Benzine",
+  "tags": "1. fiction",
+  "pubdate": "2026-12-02",
+  "date_added": "2026-12-21 00:00:00",
+  "quality_rating": 3.0,
+  "rating_label": "書店小說",
+  "key_review": "法國學者小說家（L'Homme qui lisait des livres，2025），獲 2026 法國內在自由圖書獎、入選書店人獎決選；以加薩書店老人一生寫閱讀與抵抗",
+  "confidence": "推測",
+  "weight": "",
+  "role": "",
+  "device": [
+   "paper book"
+  ],
+  "reading_status": "",
+  "cover": "covers/1999.jpg"
  }
 ]
