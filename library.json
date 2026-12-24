@@ -119,7 +119,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "skim",
   "cover": "covers/14.jpg"
  },
  {
@@ -412,7 +412,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [],
-  "reading_status": "",
+  "reading_status": "DNF",
   "cover": "covers/39.jpg"
  },
  {
@@ -1629,7 +1629,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/173.jpg"
  },
  {
@@ -4443,7 +4443,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "DNF",
   "cover": "covers/387.jpg"
  },
  {
@@ -4651,7 +4651,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "reread",
   "cover": "covers/399.jpg"
  },
  {
@@ -9680,7 +9680,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "DNF",
   "cover": "covers/1005.jpg"
  },
  {
@@ -9699,7 +9699,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "DNF",
   "cover": "covers/1006.jpg"
  },
  {
@@ -9832,7 +9832,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1013.jpg"
  },
  {
@@ -9889,7 +9889,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1016.jpg"
  },
  {
@@ -10152,9 +10152,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "device": [
-   "paper book"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1030.jpg"
  },
@@ -10854,7 +10852,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1068.jpg"
  },
  {
@@ -10873,7 +10871,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1069.jpg"
  },
  {
@@ -11495,9 +11493,7 @@
   "confidence": "推測",
   "weight": "輕",
   "role": "調劑",
-  "device": [
-   "paper book"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1102.jpg"
  },
@@ -12201,7 +12197,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "reread",
   "cover": "covers/1139.jpg"
  },
  {
@@ -12481,9 +12477,7 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [
-   "paper book"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1155.jpg"
  },
@@ -12853,9 +12847,7 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [
-   "paper book"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1178.jpg"
  },
@@ -12872,9 +12864,7 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [
-   "paper book"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1179.jpg"
  },
@@ -12910,9 +12900,7 @@
   "confidence": "推測",
   "weight": "中",
   "role": "調劑",
-  "device": [
-   "paper book"
-  ],
+  "device": [],
   "reading_status": "",
   "cover": "covers/1182.jpg"
  },
@@ -13426,7 +13414,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1212.jpg"
  },
  {
@@ -14298,7 +14286,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1258.jpg"
  },
  {
@@ -21520,7 +21508,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [],
-  "reading_status": "",
+  "reading_status": "reading",
   "cover": "covers/1813.jpg"
  },
  {
@@ -22747,7 +22735,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1899.jpg"
  },
  {
@@ -22842,7 +22830,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1904.jpg"
  },
  {
@@ -23830,7 +23818,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "read",
   "cover": "covers/1956.jpg"
  },
  {
@@ -24381,7 +24369,7 @@
   "device": [
    "paper book"
   ],
-  "reading_status": "",
+  "reading_status": "reading",
   "cover": null
  },
  {
