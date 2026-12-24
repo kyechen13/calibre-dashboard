@@ -79,7 +79,7 @@ def main():
         JOIN custom_column_{n} cc ON cc.id = l.value WHERE l.book = b.id) AS {label}""")
         else:
             extra.append(f", NULL AS {label}")
-    # device（閱讀載體：Clara、Supernote、Readwise、paper book）是多值欄位，Calibre 欄位代號是 tags
+    # device（閱讀載體：Clara、Supernote、Readwise、paperback）是多值欄位，Calibre 欄位代號是 tags
     if "tags" in labels:
         n = labels["tags"]
         extra.append(f""", (SELECT group_concat(cc.value, '|') FROM books_custom_column_{n}_link l

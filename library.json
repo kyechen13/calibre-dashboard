@@ -81,7 +81,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/12.jpg"
@@ -117,7 +117,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "skim",
   "cover": "covers/14.jpg"
@@ -153,7 +153,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "skim",
   "cover": "covers/16.jpg"
@@ -359,7 +359,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/36.jpg"
@@ -463,7 +463,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/46.jpg"
@@ -686,7 +686,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/68.jpg"
@@ -1387,7 +1387,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/151.jpg"
@@ -1627,7 +1627,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/173.jpg"
@@ -2190,7 +2190,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/219.jpg"
@@ -2481,7 +2481,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/243.jpg"
@@ -2638,7 +2638,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reading",
   "cover": "covers/252.jpg"
@@ -2861,7 +2861,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/272.jpg"
@@ -2914,7 +2914,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/275.jpg"
@@ -2967,7 +2967,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/279.jpg"
@@ -4142,7 +4142,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/370.jpg"
@@ -4384,7 +4384,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/384.jpg"
@@ -4403,7 +4403,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/385.jpg"
@@ -4422,7 +4422,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/386.jpg"
@@ -4441,7 +4441,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "DNF",
   "cover": "covers/387.jpg"
@@ -4511,7 +4511,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/391.jpg"
@@ -4649,7 +4649,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reread",
   "cover": "covers/399.jpg"
@@ -4669,7 +4669,7 @@
   "role": "主線",
   "device": [
    "Supernote",
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/400.jpg"
@@ -5504,7 +5504,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/470.jpg"
@@ -6426,7 +6426,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/608.jpg"
@@ -6872,7 +6872,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/646.jpg"
@@ -8064,7 +8064,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "DNF",
   "cover": "covers/780.jpg"
@@ -9517,7 +9517,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/979.jpg"
@@ -9536,7 +9536,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/981.jpg"
@@ -9640,7 +9640,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1002.jpg"
@@ -9659,7 +9659,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1004.jpg"
@@ -9678,7 +9678,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "DNF",
   "cover": "covers/1005.jpg"
@@ -9697,7 +9697,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "DNF",
   "cover": "covers/1006.jpg"
@@ -9716,7 +9716,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1007.jpg"
@@ -9735,7 +9735,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1008.jpg"
@@ -9754,7 +9754,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1009.jpg"
@@ -9773,7 +9773,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1010.jpg"
@@ -9792,7 +9792,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1011.jpg"
@@ -9811,7 +9811,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1012.jpg"
@@ -9830,7 +9830,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1013.jpg"
@@ -9849,7 +9849,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1014.jpg"
@@ -9868,7 +9868,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1015.jpg"
@@ -9887,7 +9887,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1016.jpg"
@@ -9906,7 +9906,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1017.jpg"
@@ -9925,7 +9925,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1018.jpg"
@@ -9944,7 +9944,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1019.jpg"
@@ -9963,7 +9963,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1020.jpg"
@@ -9982,7 +9982,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1021.jpg"
@@ -10001,7 +10001,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1022.jpg"
@@ -10020,7 +10020,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1023.jpg"
@@ -10039,7 +10039,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1024.jpg"
@@ -10058,7 +10058,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1025.jpg"
@@ -10077,7 +10077,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1026.jpg"
@@ -10096,7 +10096,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1027.jpg"
@@ -10115,7 +10115,7 @@
   "weight": "重",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1028.jpg"
@@ -10134,7 +10134,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1029.jpg"
@@ -10170,7 +10170,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1031.jpg"
@@ -10189,7 +10189,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1032.jpg"
@@ -10208,7 +10208,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1034.jpg"
@@ -10227,7 +10227,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1035.jpg"
@@ -10246,7 +10246,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1036.jpg"
@@ -10265,7 +10265,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1037.jpg"
@@ -10284,7 +10284,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1038.jpg"
@@ -10303,7 +10303,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1039.jpg"
@@ -10322,7 +10322,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1040.jpg"
@@ -10341,7 +10341,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1041.jpg"
@@ -10360,7 +10360,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1042.jpg"
@@ -10379,7 +10379,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1043.jpg"
@@ -10398,7 +10398,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1044.jpg"
@@ -10417,7 +10417,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1045.jpg"
@@ -10436,7 +10436,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1046.jpg"
@@ -10455,7 +10455,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1047.jpg"
@@ -10474,7 +10474,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1048.jpg"
@@ -10493,7 +10493,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1049.jpg"
@@ -10512,7 +10512,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1050.jpg"
@@ -10531,7 +10531,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1051.jpg"
@@ -10550,7 +10550,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1052.jpg"
@@ -10569,7 +10569,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1053.jpg"
@@ -10588,7 +10588,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1054.jpg"
@@ -10607,7 +10607,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1055.jpg"
@@ -10626,7 +10626,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1056.jpg"
@@ -10645,7 +10645,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1057.jpg"
@@ -10664,7 +10664,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1058.jpg"
@@ -10683,7 +10683,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1059.jpg"
@@ -10702,7 +10702,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1060.jpg"
@@ -10721,7 +10721,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1061.jpg"
@@ -10774,7 +10774,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1064.jpg"
@@ -10793,7 +10793,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1065.jpg"
@@ -10812,7 +10812,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1066.jpg"
@@ -10831,7 +10831,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1067.jpg"
@@ -10850,7 +10850,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1068.jpg"
@@ -10869,7 +10869,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1069.jpg"
@@ -10888,7 +10888,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1070.jpg"
@@ -10907,7 +10907,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1071.jpg"
@@ -10926,7 +10926,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1072.jpg"
@@ -10962,7 +10962,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1074.jpg"
@@ -10981,7 +10981,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1075.jpg"
@@ -11000,7 +11000,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1076.jpg"
@@ -11019,7 +11019,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1077.jpg"
@@ -11038,7 +11038,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1078.jpg"
@@ -11057,7 +11057,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1079.jpg"
@@ -11076,7 +11076,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1080.jpg"
@@ -11095,7 +11095,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1081.jpg"
@@ -11114,7 +11114,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1082.jpg"
@@ -11133,7 +11133,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1083.jpg"
@@ -11152,7 +11152,7 @@
   "weight": "重",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1084.jpg"
@@ -11171,7 +11171,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1085.jpg"
@@ -11190,7 +11190,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1086.jpg"
@@ -11209,7 +11209,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1087.jpg"
@@ -11228,7 +11228,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1088.jpg"
@@ -11247,7 +11247,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1089.jpg"
@@ -11266,7 +11266,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1090.jpg"
@@ -11285,7 +11285,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1091.jpg"
@@ -11304,7 +11304,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1092.jpg"
@@ -11323,7 +11323,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1093.jpg"
@@ -11342,7 +11342,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1094.jpg"
@@ -11361,7 +11361,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1095.jpg"
@@ -11380,7 +11380,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1096.jpg"
@@ -11399,7 +11399,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1097.jpg"
@@ -11418,7 +11418,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1098.jpg"
@@ -11437,7 +11437,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1099.jpg"
@@ -11456,7 +11456,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1100.jpg"
@@ -11475,7 +11475,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1101.jpg"
@@ -11511,7 +11511,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1103.jpg"
@@ -11530,7 +11530,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1104.jpg"
@@ -11549,7 +11549,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1105.jpg"
@@ -11568,7 +11568,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1106.jpg"
@@ -11587,7 +11587,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1107.jpg"
@@ -11606,7 +11606,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1108.jpg"
@@ -11625,7 +11625,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1109.jpg"
@@ -11644,7 +11644,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1110.jpg"
@@ -11663,7 +11663,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1111.jpg"
@@ -11682,7 +11682,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1112.jpg"
@@ -11701,7 +11701,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1113.jpg"
@@ -11720,7 +11720,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1114.jpg"
@@ -11739,7 +11739,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1115.jpg"
@@ -11758,7 +11758,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1116.jpg"
@@ -11777,7 +11777,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1117.jpg"
@@ -11796,7 +11796,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1118.jpg"
@@ -11815,7 +11815,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1119.jpg"
@@ -11834,7 +11834,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1120.jpg"
@@ -11853,7 +11853,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1121.jpg"
@@ -11872,7 +11872,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1122.jpg"
@@ -11891,7 +11891,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1123.jpg"
@@ -11910,7 +11910,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1124.jpg"
@@ -11929,7 +11929,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1125.jpg"
@@ -11948,7 +11948,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1126.jpg"
@@ -11967,7 +11967,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1127.jpg"
@@ -11986,7 +11986,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1128.jpg"
@@ -12005,7 +12005,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1129.jpg"
@@ -12024,7 +12024,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1130.jpg"
@@ -12043,7 +12043,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1131.jpg"
@@ -12062,7 +12062,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1132.jpg"
@@ -12081,7 +12081,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1133.jpg"
@@ -12100,7 +12100,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1134.jpg"
@@ -12119,7 +12119,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1135.jpg"
@@ -12138,7 +12138,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1136.jpg"
@@ -12157,7 +12157,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1137.jpg"
@@ -12176,7 +12176,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1138.jpg"
@@ -12195,7 +12195,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reread",
   "cover": "covers/1139.jpg"
@@ -12214,7 +12214,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1140.jpg"
@@ -12233,7 +12233,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1141.jpg"
@@ -12252,7 +12252,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1142.jpg"
@@ -12288,7 +12288,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1145.jpg"
@@ -12307,7 +12307,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1146.jpg"
@@ -12326,7 +12326,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1147.jpg"
@@ -12345,7 +12345,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1148.jpg"
@@ -12364,7 +12364,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1149.jpg"
@@ -12383,7 +12383,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1150.jpg"
@@ -12402,7 +12402,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1151.jpg"
@@ -12421,7 +12421,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1152.jpg"
@@ -12440,7 +12440,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1153.jpg"
@@ -12459,7 +12459,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1154.jpg"
@@ -12512,7 +12512,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1158.jpg"
@@ -12531,7 +12531,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1159.jpg"
@@ -12550,7 +12550,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "skim",
   "cover": "covers/1160.jpg"
@@ -12569,7 +12569,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "skim",
   "cover": "covers/1161.jpg"
@@ -12588,7 +12588,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1162.jpg"
@@ -12607,7 +12607,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1163.jpg"
@@ -12626,7 +12626,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1165.jpg"
@@ -12645,7 +12645,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1166.jpg"
@@ -12681,7 +12681,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1169.jpg"
@@ -12700,7 +12700,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1170.jpg"
@@ -12719,7 +12719,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1171.jpg"
@@ -12738,7 +12738,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1172.jpg"
@@ -12757,7 +12757,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1173.jpg"
@@ -12776,7 +12776,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1174.jpg"
@@ -12795,7 +12795,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1175.jpg"
@@ -12882,7 +12882,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1181.jpg"
@@ -12918,7 +12918,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1183.jpg"
@@ -12937,7 +12937,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1184.jpg"
@@ -12956,7 +12956,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1186.jpg"
@@ -12975,7 +12975,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1187.jpg"
@@ -12994,7 +12994,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1188.jpg"
@@ -13013,7 +13013,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1189.jpg"
@@ -13032,7 +13032,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1190.jpg"
@@ -13051,7 +13051,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1191.jpg"
@@ -13070,7 +13070,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1193.jpg"
@@ -13089,7 +13089,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1194.jpg"
@@ -13108,7 +13108,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1195.jpg"
@@ -13127,7 +13127,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1196.jpg"
@@ -13146,7 +13146,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1197.jpg"
@@ -13165,7 +13165,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1198.jpg"
@@ -13184,7 +13184,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1199.jpg"
@@ -13203,7 +13203,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1200.jpg"
@@ -13222,7 +13222,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1201.jpg"
@@ -13241,7 +13241,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1202.jpg"
@@ -13260,7 +13260,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1203.jpg"
@@ -13279,7 +13279,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1204.jpg"
@@ -13298,7 +13298,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1205.jpg"
@@ -13317,7 +13317,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1206.jpg"
@@ -13336,7 +13336,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1207.jpg"
@@ -13355,7 +13355,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1208.jpg"
@@ -13374,7 +13374,7 @@
   "weight": "輕",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1209.jpg"
@@ -13393,7 +13393,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1211.jpg"
@@ -13412,7 +13412,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1212.jpg"
@@ -13431,7 +13431,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1213.jpg"
@@ -13450,7 +13450,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1214.jpg"
@@ -13469,7 +13469,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1215.jpg"
@@ -13488,7 +13488,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1216.jpg"
@@ -13507,7 +13507,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1217.jpg"
@@ -13526,7 +13526,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1218.jpg"
@@ -13545,7 +13545,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1219.jpg"
@@ -13564,7 +13564,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1220.jpg"
@@ -13583,7 +13583,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1221.jpg"
@@ -13602,7 +13602,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1222.jpg"
@@ -13621,7 +13621,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1223.jpg"
@@ -13640,7 +13640,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1224.jpg"
@@ -13659,7 +13659,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1225.jpg"
@@ -13678,7 +13678,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1226.jpg"
@@ -13697,7 +13697,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1227.jpg"
@@ -13716,7 +13716,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1228.jpg"
@@ -13735,7 +13735,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1229.jpg"
@@ -13754,7 +13754,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1230.jpg"
@@ -13773,7 +13773,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1231.jpg"
@@ -13792,7 +13792,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1232.jpg"
@@ -13811,7 +13811,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1233.jpg"
@@ -13830,7 +13830,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1234.jpg"
@@ -13849,7 +13849,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1235.jpg"
@@ -13868,7 +13868,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1236.jpg"
@@ -13887,7 +13887,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1237.jpg"
@@ -13906,7 +13906,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1238.jpg"
@@ -13925,7 +13925,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1239.jpg"
@@ -13944,7 +13944,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1240.jpg"
@@ -13963,7 +13963,7 @@
   "weight": "輕",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1241.jpg"
@@ -13982,7 +13982,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1242.jpg"
@@ -14001,7 +14001,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1243.jpg"
@@ -14037,7 +14037,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1245.jpg"
@@ -14056,7 +14056,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1246.jpg"
@@ -14075,7 +14075,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1247.jpg"
@@ -14094,7 +14094,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1248.jpg"
@@ -14113,7 +14113,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1249.jpg"
@@ -14132,7 +14132,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1250.jpg"
@@ -14151,7 +14151,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1251.jpg"
@@ -14170,7 +14170,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1252.jpg"
@@ -14189,7 +14189,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1253.jpg"
@@ -14208,7 +14208,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1254.jpg"
@@ -14227,7 +14227,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1255.jpg"
@@ -14246,7 +14246,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1256.jpg"
@@ -14265,7 +14265,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1257.jpg"
@@ -14284,7 +14284,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1258.jpg"
@@ -14303,7 +14303,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1259.jpg"
@@ -14322,7 +14322,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1260.jpg"
@@ -14341,7 +14341,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1261.jpg"
@@ -14360,7 +14360,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1262.jpg"
@@ -14940,7 +14940,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reread",
   "cover": "covers/1306.jpg"
@@ -15896,7 +15896,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1382.jpg"
@@ -16937,7 +16937,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1466.jpg"
@@ -17483,7 +17483,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1504.jpg"
@@ -17706,7 +17706,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1519.jpg"
@@ -17895,7 +17895,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1534.jpg"
@@ -18239,7 +18239,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1554.jpg"
@@ -18530,7 +18530,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1581.jpg"
@@ -20204,7 +20204,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1722.jpg"
@@ -20223,7 +20223,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1723.jpg"
@@ -22338,7 +22338,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reading",
   "cover": "covers/1874.jpg"
@@ -22733,7 +22733,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1899.jpg"
@@ -22752,7 +22752,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1900.jpg"
@@ -22771,7 +22771,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1901.jpg"
@@ -22790,7 +22790,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1902.jpg"
@@ -22809,7 +22809,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1903.jpg"
@@ -22828,7 +22828,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1904.jpg"
@@ -22847,7 +22847,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1905.jpg"
@@ -22866,7 +22866,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1906.jpg"
@@ -22885,7 +22885,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1907.jpg"
@@ -22904,7 +22904,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1908.jpg"
@@ -22923,7 +22923,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1909.jpg"
@@ -22942,7 +22942,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1910.jpg"
@@ -22961,7 +22961,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1911.jpg"
@@ -22980,7 +22980,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1912.jpg"
@@ -22999,7 +22999,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1913.jpg"
@@ -23018,7 +23018,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1914.jpg"
@@ -23037,7 +23037,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1915.jpg"
@@ -23056,7 +23056,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1916.jpg"
@@ -23075,7 +23075,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1917.jpg"
@@ -23094,7 +23094,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1918.jpg"
@@ -23113,7 +23113,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reading",
   "cover": "covers/1919.jpg"
@@ -23132,7 +23132,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1920.jpg"
@@ -23151,7 +23151,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1921.jpg"
@@ -23170,7 +23170,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1922.jpg"
@@ -23189,7 +23189,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1923.jpg"
@@ -23208,7 +23208,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1924.jpg"
@@ -23227,7 +23227,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1925.jpg"
@@ -23246,7 +23246,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1926.jpg"
@@ -23265,7 +23265,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1927.jpg"
@@ -23284,7 +23284,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1928.jpg"
@@ -23303,7 +23303,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1929.jpg"
@@ -23322,7 +23322,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1930.jpg"
@@ -23341,7 +23341,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1931.jpg"
@@ -23360,7 +23360,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1932.jpg"
@@ -23379,7 +23379,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1933.jpg"
@@ -23398,7 +23398,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1934.jpg"
@@ -23417,7 +23417,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1935.jpg"
@@ -23436,7 +23436,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1936.jpg"
@@ -23455,7 +23455,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1937.jpg"
@@ -23474,7 +23474,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1938.jpg"
@@ -23493,7 +23493,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1939.jpg"
@@ -23512,7 +23512,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1940.jpg"
@@ -23531,7 +23531,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1941.jpg"
@@ -23550,7 +23550,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1942.jpg"
@@ -23569,7 +23569,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1943.jpg"
@@ -23588,7 +23588,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1944.jpg"
@@ -23607,7 +23607,7 @@
   "weight": "重",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1945.jpg"
@@ -23626,7 +23626,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1946.jpg"
@@ -23645,7 +23645,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1947.jpg"
@@ -23664,7 +23664,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1948.jpg"
@@ -23683,7 +23683,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1949.jpg"
@@ -23702,7 +23702,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1950.jpg"
@@ -23721,7 +23721,7 @@
   "weight": "重",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1951.jpg"
@@ -23740,7 +23740,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1952.jpg"
@@ -23759,7 +23759,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1953.jpg"
@@ -23778,7 +23778,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1954.jpg"
@@ -23797,7 +23797,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1955.jpg"
@@ -23816,7 +23816,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1956.jpg"
@@ -23835,7 +23835,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1957.jpg"
@@ -23854,7 +23854,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1958.jpg"
@@ -23873,7 +23873,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1959.jpg"
@@ -23892,7 +23892,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1960.jpg"
@@ -23911,7 +23911,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "read",
   "cover": "covers/1961.jpg"
@@ -23930,7 +23930,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1962.jpg"
@@ -23949,7 +23949,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1963.jpg"
@@ -23968,7 +23968,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1964.jpg"
@@ -23987,7 +23987,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1965.jpg"
@@ -24006,7 +24006,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1966.jpg"
@@ -24025,7 +24025,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1967.jpg"
@@ -24044,7 +24044,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1968.jpg"
@@ -24063,7 +24063,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1969.jpg"
@@ -24082,7 +24082,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1970.jpg"
@@ -24101,7 +24101,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1971.jpg"
@@ -24120,7 +24120,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1972.jpg"
@@ -24139,7 +24139,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1973.jpg"
@@ -24158,7 +24158,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1974.jpg"
@@ -24177,7 +24177,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1975.jpg"
@@ -24196,7 +24196,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1976.jpg"
@@ -24215,7 +24215,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1977.jpg"
@@ -24234,7 +24234,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1978.jpg"
@@ -24253,7 +24253,7 @@
   "weight": "輕",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1979.jpg"
@@ -24272,7 +24272,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1980.jpg"
@@ -24291,7 +24291,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1981.jpg"
@@ -24310,7 +24310,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1982.jpg"
@@ -24329,7 +24329,7 @@
   "weight": "輕",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1983.jpg"
@@ -24348,7 +24348,7 @@
   "weight": "中",
   "role": "主線",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1984.jpg"
@@ -24367,7 +24367,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "reading",
   "cover": null
@@ -24437,7 +24437,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": null
@@ -24456,7 +24456,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": null
@@ -24475,7 +24475,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1991.jpg"
@@ -24494,7 +24494,7 @@
   "weight": "中",
   "role": "查閱",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1992.jpg"
@@ -24513,7 +24513,7 @@
   "weight": "中",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": null
@@ -24617,7 +24617,7 @@
   "weight": "輕",
   "role": "調劑",
   "device": [
-   "paper book"
+   "paperback"
   ],
   "reading_status": "",
   "cover": "covers/1999.jpg"

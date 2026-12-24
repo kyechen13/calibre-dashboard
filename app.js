@@ -20,7 +20,7 @@ const filterRefresh = document.getElementById("filter-refresh");
 const GH = { owner: "kyechen13", repo: "calibre-dashboard", path: "status_overrides.json", branch: "main" };
 const GH_URL = `https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}`;
 const STATUS_VALUES = ["reading", "TBR", "reread", "read", "skim", "DNF", "pending"];
-const DEVICE_VALUES = ["paper book", "Clara", "Supernote", "Readwise"];
+const DEVICE_VALUES = ["paperback", "Clara", "Supernote", "Readwise"];
 const TOKEN_KEY = "ghToken";
 // Calibre 裡存的是中文值，網頁上顯示英文
 const LABELS = { "輕": "Light", "中": "Medium", "重": "Heavy", "主線": "Core", "調劑": "Leisure", "查閱": "Reference" };
